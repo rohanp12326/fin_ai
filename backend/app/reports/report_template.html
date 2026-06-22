@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<title>{{ title }}</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 11pt;
+    color: #1e293b;
+    background: #ffffff;
+    line-height: 1.6;
+  }
+
+  /* ── Cover Page ── */
+  .cover {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 60%, #0e4d73 100%);
+    color: white;
+    padding: 80px 60px;
+    min-height: 280px;
+    margin-bottom: 0;
+  }
+  .cover-badge {
+    display: inline-block;
+    background: rgba(59,130,246,0.25);
+    border: 1px solid rgba(59,130,246,0.5);
+    color: #93c5fd;
+    font-size: 9pt;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 4px 14px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+  }
+  .cover h1 {
+    font-size: 26pt;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+  }
+  .cover .subtitle {
+    font-size: 13pt;
+    color: #94a3b8;
+    margin-bottom: 30px;
+  }
+  .cover-meta {
+    display: flex;
+    gap: 40px;
+    margin-top: 30px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+  }
+  .cover-meta-item { }
+  .cover-meta-item .label {
+    font-size: 8pt;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #64748b;
+    margin-bottom: 4px;
+  }
+  .cover-meta-item .value {
+    font-size: 11pt;
+    font-weight: 600;
+    color: #e2e8f0;
+  }
+
+  /* ── Status Banner ── */
+  .status-banner {
+    padding: 16px 60px;
+    font-size: 10pt;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .status-banner.approved { background: #064e3b; color: #6ee7b7; }
+  .status-banner.conditions { background: #78350f; color: #fcd34d; }
+  .status-banner.not-recommended { background: #7f1d1d; color: #fca5a5; }
+
+  /* ── Section Layout ── */
+  .section {
+    padding: 36px 60px;
+    border-bottom: 1px solid #f1f5f9;
+  }
+  .section:last-child { border-bottom: none; }
+
+  h2 {
+    font-size: 16pt;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 6px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #3b82f6;
+    display: inline-block;
+  }
+  h3 {
+    font-size: 12pt;
+    font-weight: 600;
+    color: #1e40af;
+    margin: 20px 0 10px;
+  }
+
+  /* ── Metric Grid ── */
+  .metric-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 20px;
+  }
+  .metric-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 18px;
+    text-align: center;
+  }
+  .metric-card .m-label {
+    font-size: 8pt;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #64748b;
+    margin-bottom: 8px;
+  }
+  .metric-card .m-value {
+    font-size: 22pt;
+    font-weight: 700;
+    color: #1e40af;
+  }
+  .metric-card .m-value.good { color: #065f46; }
+  .metric-card .m-value.warn { color: #92400e; }
+  .metric-card .m-value.bad  { color: #7f1d1d; }
+
+  /* ── Risk Score ── */
+  .risk-score-box {
+    background: linear-gradient(135deg, #0f172a, #1e3a5f);
+    color: white;
+    border-radius: 14px;
+    padding: 30px;
+    text-align: center;
+    margin: 20px 0;
+  }
+  .risk-score-box .score-number {
+    font-size: 52pt;
+    font-weight: 800;
+    letter-spacing: -2px;
+  }
+  .risk-score-box .score-label {
+    font-size: 10pt;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #94a3b8;
+    margin-bottom: 6px;
+  }
+  .risk-score-box .risk-level {
+    font-size: 16pt;
+    font-weight: 700;
+    margin-top: 8px;
+  }
+  .risk-level.low { color: #6ee7b7; }
+  .risk-level.medium { color: #fcd34d; }
+  .risk-level.high { color: #fca5a5; }
+
+  /* ── Weight Bars ── */
+  .weight-grid {
+    margin-top: 16px;
+  }
+  .weight-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+  }
+  .weight-row .w-label {
+    width: 140px;
+    font-size: 9pt;
+    color: #475569;
+  }
+  .weight-bar-bg {
+    flex: 1;
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+  .weight-bar-fill {
+    height: 100%;
+    border-radius: 5px;
+    background: #3b82f6;
+  }
+  .weight-bar-fill.high-risk { background: #ef4444; }
+  .weight-bar-fill.medium-risk { background: #f59e0b; }
+  .weight-bar-fill.low-risk { background: #10b981; }
+  .weight-row .w-score {
+    width: 50px;
+    text-align: right;
+    font-size: 9pt;
+    font-weight: 600;
+    color: #1e293b;
+  }
+
+  /* ── Tables ── */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 14px;
+    font-size: 9.5pt;
+  }
+  th {
+    background: #1e3a5f;
+    color: white;
+    padding: 10px 12px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 8.5pt;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  td {
+    padding: 9px 12px;
+    border-bottom: 1px solid #f1f5f9;
+    color: #334155;
+  }
+  tr:nth-child(even) td { background: #f8fafc; }
+
+  /* ── Badges ── */
+  .badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 8pt;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .badge.low    { background: #d1fae5; color: #065f46; }
+  .badge.medium { background: #fef3c7; color: #92400e; }
+  .badge.high   { background: #fee2e2; color: #7f1d1d; }
+
+  /* ── Recommendations ── */
+  .rec-list { margin-top: 14px; }
+  .rec-item {
+    display: flex;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid #f1f5f9;
+  }
+  .rec-item:last-child { border-bottom: none; }
+  .rec-num {
+    min-width: 28px;
+    height: 28px;
+    background: #1e40af;
+    color: white;
+    border-radius: 50%;
+    font-size: 8.5pt;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .rec-text {
+    flex: 1;
+    font-size: 9.5pt;
+    color: #334155;
+    padding-top: 4px;
+  }
+
+  /* ── Key Risks ── */
+  .risk-item {
+    display: flex;
+    gap: 12px;
+    padding: 10px 14px;
+    background: #fff7ed;
+    border-left: 4px solid #f59e0b;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 10px;
+    font-size: 9.5pt;
+    color: #92400e;
+  }
+
+  /* ── Feature Importance ── */
+  .feature-bar-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+  .feature-name {
+    width: 160px;
+    font-size: 9pt;
+    color: #475569;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .feature-bar-bg {
+    flex: 1;
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+  .feature-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #3b82f6, #60a5fa);
+    border-radius: 5px;
+  }
+  .feature-val {
+    width: 55px;
+    text-align: right;
+    font-size: 8.5pt;
+    font-weight: 600;
+    color: #1e293b;
+  }
+
+  /* ── Footer ── */
+  .footer {
+    padding: 20px 60px;
+    border-top: 2px solid #e2e8f0;
+    display: flex;
+    justify-content: space-between;
+    color: #94a3b8;
+    font-size: 8pt;
+  }
+
+  p { margin-bottom: 10px; }
+  ul { margin-left: 20px; margin-bottom: 10px; }
+  li { margin-bottom: 4px; font-size: 9.5pt; color: #334155; }
+</style>
+</head>
+<body>
+
+<!-- ═══════ COVER PAGE ═══════════════════════════════════════════════════════ -->
+<div class="cover">
+  <div class="cover-badge">FinAI Guard — AI Governance Report</div>
+  <h1>{{ title }}</h1>
+  <div class="subtitle">Responsible AI Assessment for Financial ML Model</div>
+  <div class="cover-meta">
+    <div class="cover-meta-item">
+      <div class="label">Model Type</div>
+      <div class="value">{{ model_type | title | replace("_", " ") }}</div>
+    </div>
+    <div class="cover-meta-item">
+      <div class="label">Dataset</div>
+      <div class="value">{{ dataset_summary.filename }}</div>
+    </div>
+    <div class="cover-meta-item">
+      <div class="label">Records</div>
+      <div class="value">{{ dataset_summary.rows | int }}</div>
+    </div>
+    <div class="cover-meta-item">
+      <div class="label">Generated</div>
+      <div class="value">{{ generated_at }}</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════ STATUS BANNER ════════════════════════════════════════════════════ -->
+{% set sl = risk_assessment.approval_status | lower %}
+{% if "approved" == sl %}
+<div class="status-banner approved">✓ FINAL STATUS: {{ risk_assessment.approval_status }} &nbsp;|&nbsp; Risk Score: {{ risk_assessment.final_risk_score | int }}/100 &nbsp;|&nbsp; Risk Level: {{ risk_assessment.risk_level }}</div>
+{% elif "conditions" in sl %}
+<div class="status-banner conditions">⚠ FINAL STATUS: {{ risk_assessment.approval_status }} &nbsp;|&nbsp; Risk Score: {{ risk_assessment.final_risk_score | int }}/100 &nbsp;|&nbsp; Risk Level: {{ risk_assessment.risk_level }}</div>
+{% else %}
+<div class="status-banner not-recommended">✗ FINAL STATUS: {{ risk_assessment.approval_status }} &nbsp;|&nbsp; Risk Score: {{ risk_assessment.final_risk_score | int }}/100 &nbsp;|&nbsp; Risk Level: {{ risk_assessment.risk_level }}</div>
+{% endif %}
+
+<!-- ═══════ 1. EXECUTIVE SUMMARY ═══════════════════════════════════════════ -->
+<div class="section">
+  <h2>1. Executive Summary</h2>
+  <p style="margin-top:16px;">
+    This report presents the results of a comprehensive AI governance assessment conducted on a
+    <strong>{{ model_type | replace("_", " ") | title }}</strong> model trained for credit-risk prediction.
+    The dataset contains <strong>{{ dataset_summary.rows | int }}</strong> records and
+    <strong>{{ dataset_summary.columns | int }}</strong> features.
+    The evaluation covered four key responsible-AI dimensions: model performance, fairness and bias,
+    explainability, and data privacy.
+  </p>
+  <p>
+    The model achieved a ROC-AUC of <strong>{{ performance.roc_auc }}</strong> and an accuracy of
+    <strong>{{ (performance.accuracy * 100) | round(1) }}%</strong>.
+    {% if fairness.bias_level != "N/A" %}
+    Fairness analysis revealed a <strong>{{ fairness.bias_level }}</strong>-level bias pattern.
+    {% endif %}
+    The overall governance risk score is <strong>{{ risk_assessment.final_risk_score | int }}/100</strong>
+    ({{ risk_assessment.risk_level }} Risk), and the final recommendation is
+    <strong>{{ risk_assessment.approval_status }}</strong>.
+  </p>
+</div>
+
+<!-- ═══════ 2. MODEL PURPOSE ═══════════════════════════════════════════════ -->
+<div class="section">
+  <h2>2. Model Purpose</h2>
+  <p style="margin-top:16px;">
+    The model is designed to classify loan applicants into <strong>low-risk</strong> and
+    <strong>high-risk</strong> categories based on financial and credit-related features.
+    It is intended to support credit-risk decision-making, helping financial institutions
+    identify applicants likely to default on their loans.
+  </p>
+  <p>
+    High-stakes automated decisions such as loan approvals demand that the model be not only accurate,
+    but also <em>fair</em>, <em>explainable</em>, and <em>privacy-preserving</em> — all of which
+    are assessed in this report.
+  </p>
+</div>
+
+<!-- ═══════ 3. DATASET OVERVIEW ════════════════════════════════════════════ -->
+<div class="section">
+  <h2>3. Dataset Overview</h2>
+  <div class="metric-grid" style="grid-template-columns: repeat(4,1fr); margin-top:20px;">
+    <div class="metric-card">
+      <div class="m-label">Total Records</div>
+      <div class="m-value">{{ dataset_summary.rows | int }}</div>
+    </div>
+    <div class="metric-card">
+      <div class="m-label">Features</div>
+      <div class="m-value">{{ dataset_summary.columns | int }}</div>
+    </div>
+    <div class="metric-card">
+      <div class="m-label">Sensitive Cols</div>
+      <div class="m-value warn">{{ dataset_summary.sensitive_columns | length }}</div>
+    </div>
+    <div class="metric-card">
+      <div class="m-label">PII Cols</div>
+      <div class="m-value {% if dataset_summary.pii_columns | length > 0 %}bad{% else %}good{% endif %}">{{ dataset_summary.pii_columns | length }}</div>
+    </div>
+  </div>
+
+  {% if dataset_summary.sensitive_columns %}
+  <h3>Sensitive Columns Detected</h3>
+  <p>{{ dataset_summary.sensitive_columns | join(", ") }}</p>
+  {% endif %}
+
+  {% if dataset_summary.pii_columns %}
+  <h3>PII Columns Detected</h3>
+  <p>{{ dataset_summary.pii_columns | join(", ") }}</p>
+  {% endif %}
+
+  {% if dataset_summary.missing_values %}
+  <h3>Missing Values</h3>
+  <table>
+    <tr><th>Column</th><th>Missing Count</th></tr>
+    {% for col, cnt in dataset_summary.missing_values.items() %}
+    <tr><td>{{ col }}</td><td>{{ cnt }}</td></tr>
+    {% endfor %}
+  </table>
+  {% endif %}
+</div>
+
+<!-- ═══════ 4. MODEL PERFORMANCE ═══════════════════════════════════════════ -->
+<div class="section">
+  <h2>4. Model Performance</h2>
+  <div class="metric-grid" style="margin-top:20px;">
+    <div class="metric-card">
+      <div class="m-label">Accuracy</div>
+      <div class="m-value {% if performance.accuracy >= 0.80 %}good{% elif performance.accuracy >= 0.70 %}warn{% else %}bad{% endif %}">{{ (performance.accuracy * 100) | round(1) }}%</div>
+    </div>
+    <div class="metric-card">
+      <div class="m-label">Precision</div>
+      <div class="m-value {% if performance.precision >= 0.80 %}good{% elif performance.precision >= 0.70 %}warn{% else %}bad{% endif %}">{{ (performance.precision * 100) | round(1) }}%</div>
+    </div>
+    <div class="metric-card">
+      <div class="m-label">Recall</div>
+      <div class="m-value {% if performance.recall >= 0.75 %}good{% elif performance.recall >= 0.60 %}warn{% else %}bad{% endif %}">{{ (performance.recall * 100) | round(1) }}%</div>
+    </div>
+    <div class="metric-card">
+      <div class="m-label">F1 Score</div>
+      <div class="m-value {% if performance.f1_score >= 0.78 %}good{% elif performance.f1_score >= 0.65 %}warn{% else %}bad{% endif %}">{{ (performance.f1_score * 100) | round(1) }}%</div>
+    </div>
+    <div class="metric-card">
+      <div class="m-label">ROC-AUC</div>
+      <div class="m-value {% if performance.roc_auc >= 0.85 %}good{% elif performance.roc_auc >= 0.70 %}warn{% else %}bad{% endif %}">{{ performance.roc_auc }}</div>
+    </div>
+    <div class="metric-card">
+      <div class="m-label">Performance Risk</div>
+      <div class="m-value {% if risk_assessment.performance_risk <= 30 %}good{% elif risk_assessment.performance_risk <= 60 %}warn{% else %}bad{% endif %}">{{ risk_assessment.performance_risk | int }}/100</div>
+    </div>
+  </div>
+  <h3>Confusion Matrix</h3>
+  <table style="max-width:350px;">
+    <tr><th></th><th>Predicted 0</th><th>Predicted 1</th></tr>
+    <tr><td><strong>Actual 0</strong></td><td>{{ performance.confusion_matrix.TN }}</td><td>{{ performance.confusion_matrix.FP }}</td></tr>
+    <tr><td><strong>Actual 1</strong></td><td>{{ performance.confusion_matrix.FN }}</td><td>{{ performance.confusion_matrix.TP }}</td></tr>
+  </table>
+  <p style="margin-top:10px; font-size:9pt; color:#64748b;">
+    False Positive Rate: {{ performance.confusion_matrix.false_positive_rate }} &nbsp;|&nbsp;
+    False Negative Rate: {{ performance.confusion_matrix.false_negative_rate }}
+  </p>
+</div>
+
+<!-- ═══════ 5. FAIRNESS & BIAS ══════════════════════════════════════════════ -->
+<div class="section">
+  <h2>5. Fairness & Bias Assessment</h2>
+  {% if fairness_details %}
+  {% for fr in fairness_details %}
+  <h3>Attribute: {{ fr.attribute }}</h3>
+  <p>Bias Level: <span class="badge {{ fr.bias_level | lower }}">{{ fr.bias_level }}</span></p>
+  <table>
+    <tr>
+      <th>Metric</th><th>Value</th><th>Threshold</th>
+    </tr>
+    <tr>
+      <td>Demographic Parity Difference</td>
+      <td>{{ fr.demographic_parity_difference }}</td>
+      <td>&lt; 0.10 (Low), 0.10–0.20 (Medium), &gt; 0.20 (High)</td>
+    </tr>
+    <tr>
+      <td>Disparate Impact Ratio</td>
+      <td>{{ fr.disparate_impact_ratio }}</td>
+      <td>&gt; 0.80 (Low), 0.60–0.80 (Medium), &lt; 0.60 (High)</td>
+    </tr>
+    <tr>
+      <td>Equal Opportunity Difference</td>
+      <td>{{ fr.equal_opportunity_difference }}</td>
+      <td>Lower is better</td>
+    </tr>
+  </table>
+
+  {% if fr.groups %}
+  <h3>Group-wise Approval Rates</h3>
+  <table>
+    <tr><th>Group</th><th>Approval Rate</th><th>Rejection Rate</th><th>FPR</th><th>FNR</th><th>Count</th></tr>
+    {% for group, metrics in fr.groups.items() %}
+    <tr>
+      <td>{{ group }}</td>
+      <td>{{ (metrics.approval_rate * 100) | round(1) }}%</td>
+      <td>{{ (metrics.rejection_rate * 100) | round(1) }}%</td>
+      <td>{{ metrics.false_positive_rate }}</td>
+      <td>{{ metrics.false_negative_rate }}</td>
+      <td>{{ metrics.count }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  {% endif %}
+  {% endfor %}
+  {% else %}
+  <p style="margin-top:16px; color:#64748b;">No sensitive attributes were specified for fairness evaluation.</p>
+  {% endif %}
+</div>
+
+<!-- ═══════ 6. EXPLAINABILITY ═══════════════════════════════════════════════ -->
+<div class="section">
+  <h2>6. Explainability Assessment</h2>
+  <p style="margin-top:16px;">{{ explainability.explanation_summary }}</p>
+  <p>Explainability Risk: <span class="badge {{ explainability.explainability_risk | lower }}">{{ explainability.explainability_risk }}</span></p>
+
+  {% if explainability.top_features %}
+  <h3>Top Feature Importances</h3>
+  {% set max_imp = explainability.top_features[0].importance %}
+  {% for feat in explainability.top_features[:10] %}
+  <div class="feature-bar-row">
+    <div class="feature-name">{{ feat.feature }}</div>
+    <div class="feature-bar-bg">
+      <div class="feature-bar-fill" style="width: {{ ((feat.importance / max_imp) * 100) | round(0) }}%"></div>
+    </div>
+    <div class="feature-val">{{ feat.importance }}</div>
+  </div>
+  {% endfor %}
+  {% endif %}
+</div>
+
+<!-- ═══════ 7. PRIVACY & DATA ETHICS ═══════════════════════════════════════ -->
+<div class="section">
+  <h2>7. Privacy & Data Ethics</h2>
+  {% if privacy_details %}
+  <table style="margin-top:16px;">
+    <tr><th>Column</th><th>Risk Type</th><th>Severity</th><th>Recommendation</th></tr>
+    {% for finding in privacy_details %}
+    <tr>
+      <td>{{ finding.column_name }}</td>
+      <td>{{ finding.risk_type }}</td>
+      <td><span class="badge {{ finding.severity | lower }}">{{ finding.severity }}</span></td>
+      <td style="font-size:8.5pt;">{{ finding.recommendation }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  {% else %}
+  <p style="margin-top:16px; color:#10b981; font-weight:600;">✓ No privacy risks detected in this dataset.</p>
+  {% endif %}
+</div>
+
+<!-- ═══════ 8. GOVERNANCE RISK SCORE ════════════════════════════════════════ -->
+<div class="section">
+  <h2>8. Governance Risk Score</h2>
+  <div class="risk-score-box" style="margin-top:20px;">
+    <div class="score-label">Overall Governance Risk Score</div>
+    <div class="score-number">{{ risk_assessment.final_risk_score | int }}</div>
+    <div style="color:#94a3b8; font-size:9pt;">out of 100</div>
+    <div class="risk-level {{ risk_assessment.risk_level | lower }}">{{ risk_assessment.risk_level }} Risk</div>
+  </div>
+
+  <h3>Risk Component Breakdown</h3>
+  <div class="weight-grid">
+    {% set components = [
+      ("Performance (20%)", risk_assessment.performance_risk),
+      ("Fairness (30%)", risk_assessment.fairness_risk),
+      ("Explainability (20%)", risk_assessment.explainability_risk),
+      ("Privacy (20%)", risk_assessment.privacy_risk),
+      ("Human Oversight (10%)", risk_assessment.human_oversight_risk)
+    ] %}
+    {% for label, score in components %}
+    <div class="weight-row">
+      <div class="w-label">{{ label }}</div>
+      <div class="weight-bar-bg">
+        <div class="weight-bar-fill {% if score > 60 %}high-risk{% elif score > 30 %}medium-risk{% else %}low-risk{% endif %}" style="width: {{ score | int }}%"></div>
+      </div>
+      <div class="w-score">{{ score | int }}/100</div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<!-- ═══════ 9. HUMAN OVERSIGHT ══════════════════════════════════════════════ -->
+<div class="section">
+  <h2>9. Human Oversight Recommendation</h2>
+  <p style="margin-top:16px;">
+    Applications where the model's confidence score falls below <strong>70%</strong> should be
+    automatically routed for manual review by a qualified credit officer.
+    Fully automated decisions for high-stakes financial products (loans above ₹5 lakh)
+    must require human sign-off.
+  </p>
+  <p>
+    The current model does not include a human-review mechanism, contributing to the
+    elevated human oversight risk score of <strong>{{ risk_assessment.human_oversight_risk | int }}/100</strong>.
+  </p>
+</div>
+
+<!-- ═══════ 10. KEY RISKS ════════════════════════════════════════════════════ -->
+<div class="section">
+  <h2>10. Key Risks Identified</h2>
+  <div style="margin-top:16px;">
+    {% for risk in key_risks %}
+    <div class="risk-item">⚠ {{ risk }}</div>
+    {% endfor %}
+  </div>
+</div>
+
+<!-- ═══════ 11. POLICY RECOMMENDATIONS ══════════════════════════════════════ -->
+<div class="section">
+  <h2>11. Policy Recommendations</h2>
+  <div class="rec-list">
+    {% for rec in recommendations %}
+    <div class="rec-item">
+      <div class="rec-num">{{ loop.index }}</div>
+      <div class="rec-text">{{ rec }}</div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<!-- ═══════ FOOTER ═══════════════════════════════════════════════════════════ -->
+<div class="footer">
+  <div>FinAI Guard — Responsible AI Governance Platform</div>
+  <div>Generated: {{ generated_at }} &nbsp;|&nbsp; Model Run: {{ model_run_id }}</div>
+  <div>CONFIDENTIAL — For regulatory review only</div>
+</div>
+
+</body>
+</html>
