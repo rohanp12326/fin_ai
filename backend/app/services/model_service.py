@@ -52,8 +52,10 @@ class ModelService:
 
         # Validate binary classification
         unique_classes = data["y_train"].nunique()
-        if unique_classes < 2:
-            raise InsufficientDataError("Target column must have at least 2 distinct classes.")
+        if unique_classes != 2:
+            raise InsufficientDataError(
+                f"Target column must be binary (have exactly 2 classes). Found {unique_classes} classes."
+            )
 
         # Train
         model = self.trainer.train_model(data["X_train"], data["y_train"], model_type)

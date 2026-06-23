@@ -1,18 +1,13 @@
 "use client";
 import { useState, useEffect } from "react";
-import { generateReport } from "@/api/datasetApi";
-
-const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000/api";
-
-function RiskBadge({ level }: { level: string }) {
-  const cls = level === "Low" ? "badge-low" : level === "Medium" ? "badge-medium" : "badge-high";
-  return <span className={`badge ${cls}`}>{level}</span>;
-}
+import { generateReport, getReportDownloadUrl } from "@/api/reportApi";
+import RiskBadge from "@/components/RiskBadge";
+import type { ReportResponse } from "@/types/report";
 
 export default function ReportPage() {
   const [modelRunId, setModelRunId] = useState<string>("");
   const [loading, setLoading] = useState(false);
-  const [report, setReport] = useState<any>(null);
+  const [report, setReport] = useState<ReportResponse | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
@@ -27,13 +22,16 @@ export default function ReportPage() {
     try {
       const res = await generateReport(modelRunId);
       setReport(res);
-    } catch (e: any) { setError(e.message); }
-    finally { setLoading(false); }
+    } catch (e: unknown) {
+      setError(e instanceof Error ? e.message : "Report generation failed");
+    } finally {
+      setLoading(false);
+    }
   };
 
   const handleDownload = () => {
     if (!report) return;
-    window.open(`${API_BASE}/reports/${report.report_id}/download`, "_blank");
+    window.open(getReportDownloadUrl(report.report_id), "_blank");
   };
 
   return (
@@ -168,14 +166,14 @@ export default function ReportPage() {
         <div className="grid-2">
           <div className="card">
             <div style={{ fontSize: 28, marginBottom: 12 }}>📄</div>
-            <div style={{ fontWeight: 700, marginBottom: 8 }}>What's in the Report?</div>
+            <div style={{ fontWeight: 700, marginBottom: 8 }}>What&apos;s in the Report?</div>
             <ul style={{ paddingLeft: 20, color: "var(--text-muted)", fontSize: 13, lineHeight: 2 }}>
               <li>Executive summary</li>
-              <li>Dataset description & PII findings</li>
-              <li>Model performance metrics & confusion matrix</li>
+              <li>Dataset description &amp; PII findings</li>
+              <li>Model performance metrics &amp; confusion matrix</li>
               <li>Fairness analysis with group-wise rates</li>
               <li>SHAP explainability summary</li>
-              <li>Privacy & data ethics review</li>
+              <li>Privacy &amp; data ethics review</li>
               <li>Governance risk score (0–100)</li>
               <li>Policy recommendations</li>
             </ul>

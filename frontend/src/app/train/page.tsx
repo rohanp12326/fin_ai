@@ -28,6 +28,13 @@ export default function TrainPage() {
     // Pre-select detected sensitive columns
     const sensitive = cols.filter((c: any) => c.is_sensitive).map((c: any) => c.name);
     setSensitiveAttrs(sensitive);
+    
+    // Automatically pre-select default_status or other common target columns if present
+    const possibleTargets = ["default_status", "default", "defaulted", "target", "class", "label", "y"];
+    const foundTarget = cols.find((c: any) => possibleTargets.includes(c.name.toLowerCase()));
+    if (foundTarget) {
+      setTarget(foundTarget.name);
+    }
   }, []);
 
   const toggleAttr = (attr: string) => {
@@ -85,10 +92,15 @@ export default function TrainPage() {
               <label className="form-label">Target Column *</label>
               <select className="form-control" value={target} onChange={(e) => setTarget(e.target.value)}>
                 <option value="">-- Select target column --</option>
-                {colNames.map((c) => (
-                  <option key={c} value={c}>{c}</option>
+                {columns.map((c) => (
+                  <option key={c.name} value={c.name}>
+                    {c.name} ({c.dtype})
+                  </option>
                 ))}
               </select>
+              <small style={{ display: "block", marginTop: 6, color: "var(--text-muted)", fontSize: 11 }}>
+                Must be a binary classification column (exactly 2 unique values). For the sample dataset, choose <strong>default_status</strong>.
+              </small>
             </div>
 
             <div className="form-group">
