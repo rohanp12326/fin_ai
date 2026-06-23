@@ -8,7 +8,7 @@ from app.models.report_model import GovernanceReport
 from app.reports.report_generator import GovernanceReportGenerator
 from app.utils.file_utils import generate_id
 from app.utils.json_utils import safe_json_loads, safe_json_dumps
-from app.core.exceptions import ModelRunNotFound
+from app.core.exceptions import ModelRunNotFound, RiskAssessmentNotFound
 
 
 class ReportService:
@@ -68,7 +68,7 @@ class ReportService:
             .first()
         )
         if not risk_row:
-            raise Exception("Risk assessment not found. Run evaluation first.")
+            raise RiskAssessmentNotFound(model_run_id)
 
         risk_assessment = {
             "performance_risk": risk_row.performance_risk or 0,

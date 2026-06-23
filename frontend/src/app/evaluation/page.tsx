@@ -133,7 +133,7 @@ export default function EvaluationPage() {
           <button className="btn btn-primary" onClick={handleEvaluate} disabled={loading || !modelRunId}>
             {loading ? <><div className="spinner" /> Evaluating...</> : "▶ Run Full Evaluation"}
           </button>
-          {data && (
+          {data && data.risk && (
             <Link href="/report" className="btn btn-success">
               📋 Generate Report
             </Link>
@@ -278,11 +278,13 @@ export default function EvaluationPage() {
           )}
 
           {/* CTA */}
-          <div style={{ textAlign: "center" }}>
-            <Link href="/report" className="btn btn-primary btn-lg">
-              📋 Generate Governance Report →
-            </Link>
-          </div>
+          {data.risk && (
+            <div style={{ textAlign: "center" }}>
+              <Link href="/report" className="btn btn-primary btn-lg">
+                📋 Generate Governance Report →
+              </Link>
+            </div>
+          )}
         </>
       )}
     </div>
