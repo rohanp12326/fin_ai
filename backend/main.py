@@ -10,6 +10,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from app.db.database import create_tables
 from app.api import dataset_routes, model_routes, evaluation_routes, report_routes, dashboard_routes
+from app.api import agent_routes
 from app.core.config import CHARTS_DIR
 from app.core.logger import setup_logging
 
@@ -78,6 +79,11 @@ app.include_router(model_routes.router, prefix="/api")
 app.include_router(evaluation_routes.router, prefix="/api")
 app.include_router(report_routes.router, prefix="/api")
 app.include_router(dashboard_routes.router, prefix="/api")
+app.include_router(agent_routes.router, prefix="/api")
+
+# WebSocket agent stream (no /api prefix — WS path is /ws/agent/{session_id})
+app.include_router(agent_routes.ws_router, prefix="")
+
 
 
 # ── Chart file serving ────────────────────────────────────────────────────────

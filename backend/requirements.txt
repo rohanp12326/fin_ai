@@ -17,3 +17,9 @@ kaleido==0.2.1
 reportlab==4.2.0
 pytest==8.2.2
 httpx==0.27.0
+
+# ── Agent Audit dependencies ───────────────────────────────────────────────────
+psutil>=5.9.0
+onnxruntime>=1.18.0
+websockets>=12.0
+

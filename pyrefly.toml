@@ -1,0 +1,8 @@
+# pyrefly.toml at root workspace
+search-paths = [
+  "backend",
+  "backend/venv/lib/python3.14/site-packages"
+]
+site-package-path = [
+  "backend/venv/lib/python3.14/site-packages"
+]

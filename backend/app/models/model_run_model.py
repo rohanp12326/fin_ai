@@ -23,3 +23,10 @@ class ModelRun(Base):
     top_features_json = Column(Text)        # JSON list of {feature, importance}
     shap_chart_path = Column(String)
     created_at = Column(DateTime(timezone=True), server_default=func.now())
+
+    # ── Agent Audit fields (populated when model_type == "agent_external") ────
+    agent_x_test_path = Column(String)          # Path to X_test JSON in workspace
+    agent_y_test_path = Column(String)          # Path to y_test JSON in workspace
+    agent_y_pred_path = Column(String)          # Path to y_pred JSON in workspace
+    agent_y_proba_json = Column(Text)           # JSON list of probabilities (optional)
+    agent_feature_names_json = Column(Text)     # JSON list of feature names

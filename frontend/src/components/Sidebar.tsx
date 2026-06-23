@@ -8,7 +8,9 @@ const navItems = [
   { href: "/train", label: "Train Model", icon: "🤖" },
   { href: "/evaluation", label: "Evaluation", icon: "📊" },
   { href: "/report", label: "Governance Report", icon: "📋" },
+  { href: "/agent-audit", label: "Agent Audit", icon: "🧠", highlight: true },
 ];
+
 
 export default function Sidebar() {
   const pathname = usePathname();
@@ -27,16 +29,32 @@ export default function Sidebar() {
 
       <nav className="sidebar-nav">
         <div className="nav-section-label">Navigation</div>
-        {navItems.map((item) => (
-          <Link
-            key={item.href}
-            href={item.href}
-            className={`nav-link ${pathname === item.href ? "active" : ""}`}
-          >
-            <span>{item.icon}</span>
-            <span>{item.label}</span>
-          </Link>
-        ))}
+        {navItems.map((item) => {
+          const isHighlight = (item as any).highlight;
+          const isActive = pathname === item.href;
+          return (
+            <Link
+              key={item.href}
+              href={item.href}
+              className={`nav-link ${isActive ? "active" : ""}`}
+              style={isHighlight ? {
+                background: isActive ? "rgba(99,102,241,0.2)" : "rgba(99,102,241,0.08)",
+                border: "1px solid rgba(99,102,241,0.25)",
+                color: isActive ? "#a78bfa" : "#818cf8",
+                marginTop: 8,
+              } : {}}
+            >
+              <span>{item.icon}</span>
+              <span>{item.label}</span>
+              {isHighlight && (
+                <span style={{ marginLeft: "auto", fontSize: 9, fontWeight: 700, background: "rgba(99,102,241,0.3)", color: "#c4b5fd", padding: "2px 6px", borderRadius: 8 }}>
+                  NEW
+                </span>
+              )}
+            </Link>
+          );
+        })}
+
 
         <div className="nav-section-label" style={{ marginTop: 32 }}>Workflow</div>
         <div style={{ padding: "0 8px" }}>

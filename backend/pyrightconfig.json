@@ -1,0 +1,8 @@
+{
+  "venvPath": "/run/media/rohan-patil/Local Disc2/2026 Learnings/projects/FinAI/backend",
+  "venv": "venv",
+  "extraPaths": [
+    ".",
+    "venv/lib/python3.14/site-packages"
+  ]
+}

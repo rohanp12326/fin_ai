@@ -47,6 +47,14 @@ const workflow = [
   { step: "4", title: "Report", desc: "Download PDF governance report", icon: "📋" },
 ];
 
+const agentWorkflow = [
+  { step: "1", title: "Give Project Path", desc: "Point to your ML project folder", icon: "📂" },
+  { step: "2", title: "Agent Explores", desc: "Reads code, detects framework", icon: "🔍" },
+  { step: "3", title: "Agent Infers", desc: "Runs model in isolated sandbox", icon: "⚙️" },
+  { step: "4", title: "Full Audit", desc: "Fairness, privacy, risk, report", icon: "📊" },
+];
+
+
 export default function HomePage() {
   return (
     <div className="animate-fade">
@@ -137,11 +145,64 @@ export default function HomePage() {
           <Link href="/dataset" className="btn btn-primary btn-lg">
             🚀 Get Started – Upload Dataset
           </Link>
+          <Link href="/agent-audit" className="btn btn-lg" style={{
+            background: "linear-gradient(135deg, rgba(99,102,241,0.15), rgba(139,92,246,0.15))",
+            border: "1px solid rgba(99,102,241,0.4)",
+            color: "#a78bfa",
+          }}>
+            🤖 Agent Audit – Bring Your Own Model
+          </Link>
           <Link href="/evaluation" className="btn btn-secondary btn-lg">
             📊 View Dashboard
           </Link>
         </div>
       </div>
+
+      {/* ── Agent Audit Highlight Card ────────────────────────────── */}
+      <div
+        className="card mb-8"
+        style={{
+          background: "linear-gradient(135deg, rgba(99,102,241,0.06), rgba(139,92,246,0.04))",
+          border: "1px solid rgba(99,102,241,0.2)",
+          position: "relative",
+          overflow: "hidden",
+        }}
+      >
+        {/* Glow */}
+        <div style={{ position: "absolute", top: -60, right: -60, width: 200, height: 200, background: "radial-gradient(circle, rgba(99,102,241,0.12), transparent 70%)", borderRadius: "50%", pointerEvents: "none" }} />
+
+        <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: 24, flexWrap: "wrap" as const }}>
+          <div style={{ flex: 1, minWidth: 280 }}>
+            <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 10 }}>
+              <span style={{ fontSize: 28 }}>🤖</span>
+              <div>
+                <div style={{ fontWeight: 800, fontSize: 16 }}>Agent Audit — Bring Your Own Model</div>
+                <div style={{ fontSize: 12, color: "#a78bfa", fontWeight: 600 }}>Powered by ReAct Agent · 28 Tools · Fully Autonomous</div>
+              </div>
+            </div>
+            <p style={{ fontSize: 13, color: "var(--text-secondary)", lineHeight: 1.7, marginBottom: 16, maxWidth: 520 }}>
+              Have your own ML model? The agent autonomously inspects your project, understands your code,
+              runs inference in a secure sandbox, and audits the results — no hardcoded pipeline,
+              no templates. Works with sklearn, XGBoost, LightGBM, ONNX, PyTorch and more.
+            </p>
+            <Link href="/agent-audit" className="btn btn-primary">
+              Start Agent Audit →
+            </Link>
+          </div>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 0, minWidth: 360 }}>
+            {agentWorkflow.map((w, i) => (
+              <div key={i} style={{ padding: "16px 12px", textAlign: "center", borderRight: i < 3 ? "1px solid rgba(99,102,241,0.15)" : "none", position: "relative" }}>
+                <div style={{ fontSize: 24, marginBottom: 6 }}>{w.icon}</div>
+                <div style={{ width: 24, height: 24, borderRadius: "50%", background: "rgba(99,102,241,0.2)", color: "#a78bfa", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 11, fontWeight: 800, margin: "0 auto 8px" }}>{w.step}</div>
+                <div style={{ fontWeight: 700, fontSize: 12, marginBottom: 3 }}>{w.title}</div>
+                <div style={{ fontSize: 11, color: "var(--text-muted)" }}>{w.desc}</div>
+                {i < 3 && <div style={{ position: "absolute", right: -8, top: "50%", transform: "translateY(-50%)", color: "rgba(99,102,241,0.5)", fontSize: 14, zIndex: 1 }}>→</div>}
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
 
       {/* Workflow Steps */}
       <div className="card mb-8">
