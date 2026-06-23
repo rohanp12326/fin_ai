@@ -2,6 +2,7 @@ import os
 from datetime import datetime
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from app.core.config import REPORTS_DIR
+from app.reports.pdf_renderer import PDFRenderer
 
 
 TEMPLATE_DIR = os.path.dirname(__file__)
@@ -13,7 +14,10 @@ jinja_env = Environment(
 
 
 class GovernanceReportGenerator:
-    """Builds report context dict and renders HTML → PDF."""
+    """Builds report context dict and renders HTML → PDF via PDFRenderer."""
+
+    def __init__(self):
+        self._renderer = PDFRenderer()
 
     def build_report_context(
         self,
@@ -51,19 +55,5 @@ class GovernanceReportGenerator:
         return template.render(**context)
 
     def generate_pdf(self, html: str, report_id: str) -> str:
-        """Convert HTML to PDF using WeasyPrint. Falls back to HTML if unavailable."""
-        os.makedirs(REPORTS_DIR, exist_ok=True)
-        pdf_path = os.path.join(REPORTS_DIR, f"{report_id}.pdf")
-        html_path = os.path.join(REPORTS_DIR, f"{report_id}.html")
-
-        # Always save HTML as backup
-        with open(html_path, "w", encoding="utf-8") as f:
-            f.write(html)
-
-        try:
-            from weasyprint import HTML
-            HTML(string=html, base_url=REPORTS_DIR).write_pdf(pdf_path)
-            return pdf_path
-        except Exception:
-            # Fallback: save HTML only
-            return html_path
+        """Delegate HTML → PDF conversion to PDFRenderer."""
+        return self._renderer.render(html, REPORTS_DIR, report_id)

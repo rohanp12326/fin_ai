@@ -1,5 +1,6 @@
 from pydantic import BaseModel
 from typing import List, Dict, Any, Optional
+from app.schemas.risk_schema import RiskBreakdown  # noqa: F401 – re-exported for backwards compat
 
 
 class FullEvaluationRequest(BaseModel):
@@ -39,17 +40,6 @@ class ExplainabilityResult(BaseModel):
     shap_chart_url: Optional[str] = None
 
 
-class RiskBreakdown(BaseModel):
-    performance_risk: float
-    fairness_risk: float
-    explainability_risk: float
-    privacy_risk: float
-    human_oversight_risk: float
-    final_risk_score: float
-    risk_level: str
-    approval_status: str
-
-
 class FullEvaluationResponse(BaseModel):
     model_run_id: str
     performance_summary: Dict[str, Any]
@@ -61,3 +51,4 @@ class FullEvaluationResponse(BaseModel):
     privacy_details: List[PrivacyFindingSchema]
     key_risks: List[str]
     recommendations: List[str]
+    risk_assessment_id: str

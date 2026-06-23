@@ -1,0 +1,1001 @@
+age,gender,income,employment_status,credit_history,loan_amount,loan_duration,marital_status,location,num_dependents,previous_loans,savings_account,education,default_status
+60,Male,66831,Unemployed,Fair,120268,12,Married,Urban,3,0,No,Undergraduate,1
+50,Female,55660,Self-Employed,Good,306306,60,Married,Urban,2,0,No,High School,1
+36,Male,65238,Salaried,Good,176218,60,Married,Semi-Urban,3,3,Yes,Undergraduate,0
+64,Male,51421,Self-Employed,Fair,430350,36,Married,Urban,2,3,No,Graduate,1
+29,Male,54891,Salaried,Fair,274126,60,Married,Semi-Urban,2,1,No,Graduate,0
+42,Male,42666,Salaried,Fair,220635,48,Single,Rural,3,2,Yes,Undergraduate,0
+60,Female,54300,Salaried,Fair,220824,24,Single,Urban,1,2,Yes,Graduate,1
+40,Male,48333,Self-Employed,Good,276305,24,Single,Urban,3,2,Yes,Undergraduate,0
+44,Male,51503,Salaried,Good,445783,12,Single,Urban,3,3,Yes,Graduate,0
+32,Male,41665,Self-Employed,Good,459337,60,Married,Semi-Urban,2,2,No,High School,0
+32,Male,61178,Self-Employed,Good,444890,12,Single,Urban,0,1,Yes,Undergraduate,0
+45,Female,30790,Salaried,Good,126411,24,Married,Urban,2,3,No,Undergraduate,0
+57,Male,44633,Self-Employed,Fair,159876,24,Married,Semi-Urban,4,3,No,Graduate,1
+61,Female,71235,Salaried,Fair,248153,60,Single,Urban,3,2,No,Graduate,1
+45,Female,26025,Self-Employed,Good,210212,48,Married,Semi-Urban,3,0,No,Undergraduate,0
+24,Female,10000,Salaried,Fair,190399,48,Single,Semi-Urban,1,0,Yes,Undergraduate,1
+43,Female,52329,Unemployed,Fair,73331,60,Married,Semi-Urban,2,1,Yes,Graduate,0
+23,Female,39860,Salaried,Good,73004,60,Single,Urban,1,2,No,Graduate,0
+45,Female,65217,Salaried,Fair,288441,12,Married,Rural,3,2,Yes,Graduate,1
+51,Male,42389,Self-Employed,Fair,431387,60,Married,Semi-Urban,2,3,Yes,Undergraduate,0
+59,Male,32913,Salaried,Fair,453708,48,Single,Urban,2,3,No,Graduate,0
+23,Male,43483,Salaried,Fair,498013,60,Married,Urban,4,2,No,Undergraduate,0
+42,Male,66861,Self-Employed,Fair,239167,12,Married,Urban,4,3,Yes,Undergraduate,1
+54,Female,56507,Self-Employed,Good,456965,12,Married,Rural,0,2,No,Undergraduate,1
+33,Female,10000,Self-Employed,Good,375361,12,Single,Rural,4,1,No,High School,1
+43,Male,48715,Salaried,Good,139044,12,Single,Semi-Urban,2,3,Yes,High School,0
+46,Male,49715,Self-Employed,Poor,321189,36,Married,Rural,4,2,Yes,Undergraduate,1
+48,Male,44635,Salaried,Good,332260,60,Divorced,Urban,0,3,No,Graduate,0
+63,Female,32782,Self-Employed,Good,68667,24,Single,Urban,3,1,Yes,Graduate,0
+49,Female,68890,Self-Employed,Poor,387201,60,Single,Rural,4,3,Yes,Undergraduate,1
+37,Male,69880,Salaried,Poor,124205,36,Single,Semi-Urban,2,2,Yes,Undergraduate,0
+36,Female,10000,Salaried,Fair,77302,12,Married,Urban,3,3,No,Undergraduate,1
+24,Female,29040,Salaried,Good,454499,36,Single,Semi-Urban,2,3,Yes,Graduate,0
+58,Male,42105,Salaried,Good,212007,48,Married,Rural,3,2,Yes,Undergraduate,0
+28,Female,63970,Salaried,Good,122534,48,Married,Semi-Urban,2,0,Yes,Graduate,0
+42,Female,45697,Salaried,Good,275414,60,Divorced,Rural,4,3,No,Undergraduate,0
+30,Male,31328,Self-Employed,Good,212696,60,Single,Semi-Urban,4,3,Yes,Graduate,0
+60,Male,59190,Salaried,Fair,63440,24,Married,Urban,0,1,Yes,Undergraduate,0
+39,Male,40773,Unemployed,Poor,423145,24,Married,Rural,3,0,No,Graduate,1
+25,Male,42651,Salaried,Good,358645,48,Single,Urban,0,1,Yes,Graduate,1
+46,Female,44456,Self-Employed,Fair,444485,12,Married,Rural,1,2,No,Undergraduate,1
+35,Female,56486,Self-Employed,Fair,320012,36,Married,Urban,4,2,No,Graduate,1
+30,Male,38829,Salaried,Good,211323,24,Married,Semi-Urban,3,1,No,Undergraduate,0
+47,Male,58738,Salaried,Fair,390053,24,Married,Urban,0,3,Yes,Undergraduate,1
+23,Male,43538,Self-Employed,Good,134523,12,Single,Urban,0,0,No,Undergraduate,0
+41,Male,23659,Salaried,Good,219801,12,Married,Urban,1,1,No,Graduate,0
+49,Female,44264,Unemployed,Fair,65734,60,Single,Rural,0,1,No,Undergraduate,1
+28,Male,24695,Salaried,Good,223501,36,Married,Rural,2,2,Yes,Undergraduate,1
+29,Male,45819,Unemployed,Poor,222409,12,Single,Urban,4,3,No,Undergraduate,1
+56,Male,61589,Salaried,Good,483541,24,Divorced,Rural,0,0,Yes,Undergraduate,0
+35,Female,23527,Self-Employed,Fair,395744,24,Single,Rural,0,1,Yes,Graduate,1
+38,Male,52285,Self-Employed,Good,320577,48,Single,Semi-Urban,1,0,Yes,Graduate,0
+57,Female,28419,Self-Employed,Good,190183,12,Divorced,Urban,2,0,No,Graduate,0
+61,Male,49034,Salaried,Good,153986,60,Married,Rural,0,1,Yes,Graduate,0
+25,Female,62204,Self-Employed,Fair,375897,36,Single,Semi-Urban,4,0,Yes,Graduate,1
+23,Female,10000,Salaried,Poor,163783,60,Single,Rural,4,2,No,Undergraduate,1
+27,Male,22710,Self-Employed,Poor,261655,24,Married,Rural,0,3,Yes,Undergraduate,1
+63,Male,37620,Salaried,Fair,333895,60,Married,Rural,2,3,No,Graduate,0
+25,Female,51300,Unemployed,Fair,197525,24,Divorced,Semi-Urban,4,3,Yes,High School,1
+50,Female,41672,Salaried,Fair,266916,24,Single,Urban,4,2,Yes,Undergraduate,0
+39,Male,44082,Self-Employed,Fair,482184,24,Married,Urban,2,2,No,High School,1
+47,Male,85859,Unemployed,Fair,211149,24,Married,Urban,2,2,No,Undergraduate,0
+55,Female,20750,Self-Employed,Fair,289654,24,Single,Urban,0,3,Yes,Undergraduate,0
+31,Female,67709,Salaried,Poor,477991,48,Married,Semi-Urban,3,0,No,Graduate,1
+57,Male,38000,Salaried,Good,239216,60,Single,Semi-Urban,1,2,Yes,Graduate,0
+35,Female,55989,Unemployed,Poor,360714,48,Single,Rural,3,1,Yes,Graduate,1
+52,Male,87578,Salaried,Fair,227169,48,Single,Urban,3,2,Yes,Undergraduate,0
+36,Female,58773,Salaried,Good,336647,12,Married,Semi-Urban,4,1,Yes,Graduate,0
+29,Male,52449,Self-Employed,Good,183851,12,Single,Urban,2,3,Yes,Undergraduate,0
+35,Male,76982,Self-Employed,Good,398984,12,Single,Urban,4,1,Yes,Graduate,0
+44,Male,67495,Salaried,Fair,181827,36,Single,Urban,1,2,Yes,High School,0
+61,Female,29012,Self-Employed,Poor,351407,12,Married,Semi-Urban,0,2,Yes,Graduate,1
+42,Male,50890,Self-Employed,Good,420635,60,Married,Urban,1,0,Yes,Graduate,0
+37,Male,10650,Salaried,Poor,367231,48,Divorced,Semi-Urban,4,3,Yes,Graduate,1
+39,Male,34196,Unemployed,Poor,485497,60,Married,Urban,4,1,No,Graduate,1
+45,Male,51281,Salaried,Good,101482,12,Married,Rural,4,3,No,Graduate,0
+47,Female,32957,Salaried,Poor,498073,36,Married,Rural,4,2,Yes,Undergraduate,1
+46,Male,50467,Salaried,Poor,172989,36,Single,Rural,3,0,No,Graduate,0
+62,Female,44732,Salaried,Fair,460616,48,Married,Rural,0,2,No,Graduate,1
+50,Female,55728,Unemployed,Fair,352259,60,Married,Rural,3,2,Yes,High School,1
+36,Male,36516,Salaried,Poor,326393,24,Married,Rural,4,2,Yes,Graduate,1
+22,Male,26197,Salaried,Fair,294255,60,Single,Semi-Urban,2,1,No,High School,0
+46,Male,74562,Salaried,Good,490041,12,Married,Urban,3,2,Yes,High School,0
+28,Male,35086,Self-Employed,Poor,160361,24,Married,Urban,4,3,No,Graduate,1
+30,Male,58200,Self-Employed,Fair,336744,36,Married,Urban,4,3,No,Graduate,1
+45,Male,73704,Salaried,Fair,349850,48,Single,Semi-Urban,0,0,No,Graduate,0
+22,Female,48253,Salaried,Good,331366,48,Married,Semi-Urban,1,3,No,Undergraduate,1
+29,Male,27873,Unemployed,Fair,411185,36,Married,Rural,3,2,Yes,Undergraduate,1
+45,Male,41427,Salaried,Good,416648,12,Married,Rural,3,2,Yes,Undergraduate,0
+32,Female,65350,Salaried,Poor,91139,36,Divorced,Urban,3,3,No,Undergraduate,1
+38,Male,49124,Salaried,Good,164919,12,Single,Semi-Urban,4,0,Yes,Graduate,0
+29,Female,20897,Self-Employed,Good,297677,24,Divorced,Rural,0,0,No,High School,0
+56,Female,56932,Salaried,Good,353446,36,Single,Urban,4,3,No,Undergraduate,0
+56,Male,60390,Salaried,Good,275756,12,Married,Semi-Urban,4,1,No,Undergraduate,0
+54,Female,37893,Salaried,Fair,399982,24,Single,Urban,2,1,Yes,High School,0
+26,Male,57204,Unemployed,Poor,189718,36,Married,Semi-Urban,0,1,Yes,Undergraduate,1
+63,Male,49900,Salaried,Poor,194615,48,Single,Urban,3,1,Yes,Graduate,0
+60,Male,41051,Self-Employed,Good,275568,36,Married,Rural,1,3,Yes,Graduate,0
+62,Male,19129,Salaried,Good,203857,60,Married,Semi-Urban,3,0,No,Undergraduate,1
+49,Female,66559,Salaried,Poor,390497,36,Divorced,Urban,4,2,No,Graduate,1
+28,Male,60184,Self-Employed,Poor,474622,60,Married,Urban,0,2,No,High School,1
+30,Male,56677,Salaried,Fair,401136,24,Single,Urban,0,3,Yes,Graduate,0
+29,Male,75890,Unemployed,Fair,363572,36,Married,Rural,0,2,Yes,Undergraduate,1
+33,Female,63903,Unemployed,Good,73777,24,Married,Semi-Urban,2,1,No,Undergraduate,0
+55,Male,58731,Unemployed,Poor,107939,24,Single,Urban,3,0,Yes,Graduate,1
+54,Female,10000,Salaried,Fair,496242,12,Single,Urban,2,3,Yes,High School,1
+44,Male,68937,Self-Employed,Good,398594,24,Single,Semi-Urban,1,0,No,High School,0
+45,Female,46661,Salaried,Good,472769,24,Married,Semi-Urban,4,3,No,Undergraduate,1
+58,Female,51249,Unemployed,Poor,73548,36,Married,Semi-Urban,2,3,Yes,Graduate,1
+56,Female,51386,Self-Employed,Good,480481,36,Single,Urban,2,3,No,Graduate,0
+61,Female,60476,Self-Employed,Good,175549,48,Single,Semi-Urban,4,3,Yes,Graduate,0
+43,Male,67443,Salaried,Fair,483917,12,Married,Semi-Urban,0,0,No,Graduate,1
+48,Female,57684,Salaried,Good,494503,24,Divorced,Rural,4,2,Yes,Undergraduate,0
+56,Male,54505,Salaried,Good,187799,12,Single,Rural,3,3,Yes,High School,0
+22,Male,49630,Self-Employed,Poor,291532,60,Divorced,Semi-Urban,4,1,No,Undergraduate,1
+56,Male,10000,Salaried,Poor,231789,24,Single,Semi-Urban,0,3,Yes,High School,1
+58,Female,39248,Salaried,Poor,475643,12,Single,Urban,4,0,No,Undergraduate,1
+35,Male,26168,Self-Employed,Poor,197764,48,Married,Rural,2,3,No,Undergraduate,1
+24,Female,69214,Self-Employed,Fair,81625,48,Married,Urban,1,1,No,High School,0
+22,Female,57380,Salaried,Poor,337062,24,Single,Urban,2,0,No,Undergraduate,1
+26,Female,35837,Self-Employed,Good,484352,60,Married,Urban,1,3,Yes,High School,0
+47,Female,37845,Salaried,Fair,426970,48,Married,Rural,4,1,No,Graduate,1
+35,Female,37120,Salaried,Poor,164881,48,Married,Urban,3,0,Yes,Graduate,0
+60,Female,36763,Salaried,Good,495625,60,Married,Urban,4,3,Yes,High School,0
+48,Female,16108,Salaried,Good,327721,12,Divorced,Urban,0,1,No,Undergraduate,1
+30,Female,11774,Salaried,Fair,397299,48,Single,Urban,4,0,Yes,High School,1
+36,Female,45580,Self-Employed,Good,161776,36,Married,Urban,1,3,Yes,High School,0
+36,Female,66506,Salaried,Good,411390,48,Married,Rural,2,0,Yes,Graduate,0
+47,Male,34246,Salaried,Poor,283996,12,Single,Rural,3,1,No,Undergraduate,1
+63,Male,51068,Unemployed,Poor,307831,12,Single,Urban,4,3,No,Graduate,1
+34,Male,59685,Salaried,Good,262803,24,Divorced,Rural,4,3,Yes,Undergraduate,0
+53,Male,25132,Salaried,Good,208761,36,Single,Semi-Urban,2,3,Yes,Undergraduate,0
+60,Female,44600,Self-Employed,Good,192226,12,Married,Urban,3,1,No,Graduate,0
+53,Female,31669,Unemployed,Poor,407092,60,Married,Semi-Urban,4,2,Yes,Undergraduate,1
+25,Female,77122,Self-Employed,Fair,71341,36,Divorced,Rural,4,3,Yes,Undergraduate,0
+51,Male,76249,Self-Employed,Good,409698,36,Single,Urban,1,1,Yes,Graduate,0
+58,Female,25153,Self-Employed,Fair,255753,60,Single,Urban,1,0,Yes,High School,1
+44,Female,52717,Salaried,Good,419942,48,Married,Rural,0,0,Yes,Undergraduate,0
+60,Female,66351,Self-Employed,Fair,358474,60,Single,Semi-Urban,2,1,No,High School,1
+36,Female,61966,Salaried,Poor,299141,60,Single,Urban,3,2,Yes,Graduate,1
+64,Female,46631,Unemployed,Fair,399903,48,Married,Semi-Urban,4,1,No,Graduate,1
+50,Male,71131,Salaried,Fair,249488,48,Married,Semi-Urban,4,0,No,Undergraduate,0
+57,Female,26909,Self-Employed,Good,306139,48,Married,Rural,0,0,No,Graduate,0
+34,Male,38938,Salaried,Fair,398951,48,Married,Semi-Urban,4,3,Yes,High School,1
+53,Male,27447,Self-Employed,Fair,345457,48,Married,Urban,2,2,Yes,Graduate,0
+28,Female,60649,Salaried,Good,359044,60,Married,Semi-Urban,0,1,Yes,Undergraduate,0
+43,Male,33347,Unemployed,Fair,128840,24,Single,Semi-Urban,2,0,No,Undergraduate,1
+49,Female,41575,Self-Employed,Good,215767,24,Married,Urban,0,0,Yes,Graduate,0
+23,Male,57353,Salaried,Poor,211297,12,Married,Semi-Urban,4,0,Yes,Graduate,0
+63,Female,58964,Self-Employed,Good,398216,24,Single,Rural,0,1,Yes,Undergraduate,0
+27,Male,26857,Self-Employed,Poor,408511,24,Single,Urban,1,1,Yes,Undergraduate,0
+49,Female,66133,Self-Employed,Good,99156,60,Single,Semi-Urban,3,2,Yes,Graduate,1
+49,Female,54113,Salaried,Fair,258281,48,Married,Urban,4,3,Yes,High School,0
+41,Male,23365,Salaried,Fair,137453,48,Single,Urban,3,3,Yes,Graduate,1
+51,Female,18445,Salaried,Fair,208901,60,Married,Urban,4,3,Yes,Graduate,0
+32,Female,44683,Salaried,Good,75938,24,Single,Urban,3,0,Yes,Undergraduate,0
+49,Male,62001,Unemployed,Fair,109164,60,Married,Rural,1,3,No,Graduate,1
+46,Male,62514,Salaried,Fair,497746,12,Single,Urban,3,0,Yes,High School,0
+60,Male,52123,Self-Employed,Good,249271,48,Married,Semi-Urban,0,2,Yes,Graduate,1
+54,Male,45973,Salaried,Good,110282,36,Single,Urban,3,0,Yes,Graduate,0
+22,Female,55234,Salaried,Fair,359945,12,Married,Rural,4,2,Yes,Graduate,0
+48,Female,27893,Self-Employed,Fair,452681,12,Married,Semi-Urban,2,2,No,Undergraduate,1
+34,Male,78739,Unemployed,Good,315470,60,Married,Semi-Urban,3,3,Yes,Undergraduate,0
+62,Male,78478,Salaried,Good,446875,24,Single,Urban,3,3,No,Undergraduate,0
+24,Female,53576,Salaried,Good,208666,48,Divorced,Urban,3,0,No,Graduate,1
+60,Male,48946,Salaried,Fair,165819,36,Single,Urban,4,1,No,Graduate,1
+27,Male,36771,Salaried,Fair,316907,12,Married,Rural,3,3,Yes,High School,1
+29,Female,55574,Salaried,Poor,191900,36,Married,Urban,4,3,Yes,Graduate,1
+48,Female,31173,Salaried,Poor,359732,24,Divorced,Semi-Urban,4,1,No,High School,1
+30,Female,10000,Salaried,Fair,323365,24,Married,Semi-Urban,2,1,Yes,Graduate,1
+58,Female,10000,Self-Employed,Good,454427,36,Single,Urban,0,3,No,High School,1
+54,Male,29010,Salaried,Good,63569,48,Divorced,Semi-Urban,4,1,No,Graduate,1
+63,Female,48127,Salaried,Good,277966,24,Single,Semi-Urban,1,0,No,Undergraduate,0
+45,Male,51639,Salaried,Poor,87860,36,Married,Semi-Urban,3,2,Yes,Graduate,1
+36,Male,35264,Self-Employed,Fair,252630,12,Married,Urban,1,2,No,Graduate,0
+53,Male,47836,Unemployed,Good,357481,36,Married,Urban,3,3,No,Graduate,1
+53,Male,39515,Salaried,Good,495527,36,Single,Urban,2,3,No,Graduate,0
+45,Female,25013,Self-Employed,Fair,194587,60,Married,Rural,4,0,Yes,Graduate,1
+62,Male,43925,Salaried,Fair,121695,24,Married,Semi-Urban,0,1,Yes,Undergraduate,0
+33,Male,61259,Salaried,Good,303078,48,Married,Urban,4,3,Yes,Undergraduate,0
+60,Male,25918,Salaried,Poor,292599,48,Married,Rural,3,2,Yes,Undergraduate,1
+23,Male,25927,Salaried,Fair,418893,60,Single,Urban,0,0,Yes,Undergraduate,1
+24,Female,23614,Self-Employed,Good,205976,48,Single,Rural,4,0,No,Undergraduate,1
+58,Male,10000,Unemployed,Poor,241007,36,Married,Rural,0,1,Yes,Graduate,1
+38,Female,35395,Salaried,Good,355934,60,Married,Rural,3,3,No,Undergraduate,0
+23,Male,59281,Self-Employed,Poor,380724,12,Divorced,Rural,2,3,Yes,Graduate,1
+23,Female,48478,Self-Employed,Poor,55636,24,Married,Urban,2,0,Yes,High School,1
+49,Female,41614,Salaried,Fair,311578,24,Single,Urban,4,2,Yes,Graduate,0
+44,Male,47581,Salaried,Fair,389273,24,Divorced,Semi-Urban,1,3,Yes,Graduate,0
+58,Female,35220,Salaried,Good,446108,36,Married,Urban,3,2,No,Undergraduate,0
+53,Male,10000,Salaried,Poor,333816,12,Single,Urban,4,0,Yes,Graduate,1
+54,Male,60674,Salaried,Fair,317956,60,Divorced,Semi-Urban,4,3,No,High School,1
+22,Female,66422,Salaried,Fair,277693,60,Married,Urban,2,2,Yes,High School,0
+40,Male,30436,Salaried,Poor,50654,24,Married,Rural,0,0,No,Graduate,1
+23,Male,41983,Self-Employed,Poor,104633,12,Married,Rural,3,2,Yes,Graduate,1
+47,Female,40260,Self-Employed,Poor,67143,12,Married,Rural,0,3,Yes,Undergraduate,1
+53,Male,52025,Unemployed,Good,105934,12,Single,Semi-Urban,3,1,Yes,Undergraduate,1
+27,Female,78797,Salaried,Poor,379478,48,Single,Rural,1,2,Yes,Graduate,1
+53,Male,68195,Self-Employed,Fair,153463,48,Single,Rural,2,1,Yes,Undergraduate,0
+25,Female,37461,Unemployed,Poor,175851,24,Married,Semi-Urban,1,3,No,Undergraduate,1
+32,Female,55849,Self-Employed,Fair,79087,12,Married,Urban,4,1,No,Graduate,1
+38,Female,70087,Salaried,Good,192690,12,Single,Rural,2,0,No,Graduate,0
+59,Female,53166,Self-Employed,Good,320590,60,Married,Rural,4,1,Yes,Undergraduate,0
+45,Male,44906,Salaried,Fair,414271,60,Single,Urban,1,2,Yes,Graduate,0
+26,Female,53920,Salaried,Fair,361011,24,Married,Urban,3,2,Yes,High School,0
+55,Male,30934,Salaried,Good,494244,12,Single,Semi-Urban,4,1,No,Graduate,0
+27,Male,33854,Self-Employed,Fair,372245,24,Single,Urban,0,0,No,Undergraduate,1
+43,Male,23719,Salaried,Good,208272,60,Married,Rural,3,3,No,High School,0
+32,Male,51141,Unemployed,Poor,276179,60,Married,Rural,3,1,No,High School,1
+37,Male,42371,Self-Employed,Fair,400218,48,Married,Urban,1,2,Yes,Graduate,0
+54,Female,28537,Salaried,Good,242537,24,Married,Semi-Urban,1,2,Yes,Graduate,0
+30,Female,41716,Unemployed,Good,267508,24,Single,Urban,2,1,Yes,Undergraduate,0
+27,Female,54399,Salaried,Good,168422,12,Single,Semi-Urban,2,1,Yes,Graduate,0
+37,Male,83294,Unemployed,Fair,400036,12,Single,Urban,0,1,Yes,Graduate,1
+50,Female,65241,Salaried,Good,269631,48,Divorced,Semi-Urban,3,3,Yes,High School,1
+24,Male,10000,Salaried,Good,432188,36,Married,Urban,0,2,No,Graduate,1
+41,Male,49786,Self-Employed,Poor,89148,36,Married,Urban,0,2,No,Graduate,1
+57,Male,73586,Self-Employed,Poor,395072,36,Married,Urban,1,2,No,Graduate,0
+40,Male,18242,Self-Employed,Fair,201770,24,Single,Urban,0,3,No,Undergraduate,1
+47,Female,56031,Unemployed,Poor,485686,24,Married,Semi-Urban,0,0,Yes,Undergraduate,1
+24,Female,40267,Self-Employed,Good,363804,60,Single,Urban,4,2,Yes,Graduate,0
+40,Male,68005,Self-Employed,Fair,497126,24,Married,Semi-Urban,2,2,No,Graduate,0
+41,Male,53085,Unemployed,Fair,347594,24,Divorced,Rural,2,0,Yes,Graduate,1
+53,Male,27319,Self-Employed,Fair,237535,24,Divorced,Rural,3,3,Yes,Undergraduate,0
+28,Male,40982,Salaried,Good,345901,48,Married,Rural,2,0,Yes,Graduate,0
+62,Female,42166,Unemployed,Fair,128012,24,Married,Rural,3,0,Yes,High School,1
+54,Male,42536,Salaried,Good,418894,12,Single,Urban,4,0,Yes,Graduate,0
+61,Male,67385,Self-Employed,Fair,439187,12,Married,Urban,2,0,Yes,High School,0
+60,Male,28147,Unemployed,Good,474606,60,Married,Semi-Urban,4,3,Yes,Graduate,1
+39,Female,65061,Self-Employed,Good,106116,48,Single,Rural,2,3,No,Undergraduate,0
+61,Female,38955,Self-Employed,Good,194233,12,Married,Rural,2,0,Yes,Graduate,0
+22,Female,49470,Self-Employed,Good,82152,48,Single,Urban,4,1,Yes,Graduate,0
+32,Female,46447,Salaried,Fair,156379,48,Single,Urban,0,1,Yes,High School,0
+49,Male,44563,Unemployed,Good,276905,60,Married,Urban,0,1,Yes,High School,0
+46,Male,44727,Salaried,Poor,70836,48,Married,Semi-Urban,0,1,No,Graduate,1
+44,Female,74147,Salaried,Good,271439,24,Married,Semi-Urban,0,2,No,Undergraduate,0
+52,Female,61848,Salaried,Good,236720,48,Single,Urban,2,3,No,Undergraduate,0
+51,Female,37745,Salaried,Fair,207403,60,Married,Urban,1,3,Yes,High School,0
+63,Female,76655,Salaried,Good,191835,60,Single,Semi-Urban,4,0,Yes,Graduate,0
+56,Female,50493,Self-Employed,Fair,381588,60,Married,Semi-Urban,1,2,Yes,Undergraduate,1
+28,Female,52152,Salaried,Fair,143109,12,Married,Urban,1,0,Yes,Undergraduate,0
+37,Female,28253,Salaried,Good,200259,24,Married,Rural,3,0,Yes,Graduate,0
+47,Female,35050,Salaried,Good,193029,12,Married,Semi-Urban,0,3,Yes,High School,0
+23,Female,31229,Salaried,Good,447595,36,Married,Rural,2,2,Yes,Graduate,1
+22,Female,46721,Self-Employed,Good,471175,24,Single,Rural,0,1,No,Graduate,1
+33,Male,57775,Salaried,Good,132018,48,Married,Urban,0,3,Yes,Undergraduate,0
+26,Female,52344,Salaried,Good,173076,60,Married,Urban,1,2,No,Undergraduate,0
+58,Male,76760,Salaried,Good,208177,36,Married,Semi-Urban,3,2,Yes,Graduate,1
+53,Female,27244,Salaried,Fair,444093,24,Single,Urban,0,3,Yes,Graduate,0
+30,Female,47297,Salaried,Fair,229425,12,Single,Rural,4,3,No,High School,0
+62,Female,19341,Salaried,Fair,395932,60,Married,Semi-Urban,4,0,No,Graduate,1
+56,Male,26562,Self-Employed,Good,409014,12,Single,Rural,0,0,Yes,Undergraduate,0
+40,Male,70291,Self-Employed,Good,265657,24,Married,Urban,1,0,Yes,Undergraduate,0
+37,Male,35736,Salaried,Poor,395452,24,Single,Urban,1,1,Yes,Graduate,0
+24,Female,28932,Unemployed,Fair,494783,36,Married,Semi-Urban,2,3,Yes,High School,1
+41,Male,10000,Salaried,Poor,370057,48,Married,Urban,3,2,No,Undergraduate,1
+45,Male,28732,Salaried,Good,52637,12,Divorced,Semi-Urban,1,3,No,Undergraduate,0
+54,Male,40894,Unemployed,Fair,354169,36,Married,Rural,2,2,No,Undergraduate,1
+45,Female,17851,Salaried,Fair,287989,60,Single,Urban,4,1,Yes,Undergraduate,1
+32,Female,39744,Unemployed,Good,282259,48,Married,Semi-Urban,4,3,No,Undergraduate,1
+29,Male,70412,Salaried,Fair,411652,36,Single,Urban,4,2,Yes,High School,0
+57,Male,30853,Salaried,Fair,132464,12,Single,Urban,0,2,No,Graduate,1
+59,Male,26132,Salaried,Good,340886,24,Married,Rural,3,0,No,Graduate,0
+61,Female,22521,Self-Employed,Good,61831,60,Single,Rural,2,1,Yes,Graduate,1
+41,Female,22164,Self-Employed,Fair,163768,12,Single,Semi-Urban,3,3,Yes,Graduate,1
+56,Male,55711,Self-Employed,Poor,296983,48,Single,Rural,0,0,Yes,Graduate,1
+46,Female,45973,Salaried,Good,397236,48,Married,Semi-Urban,2,1,Yes,High School,0
+56,Male,64137,Salaried,Good,403023,24,Single,Urban,2,0,No,Undergraduate,0
+46,Female,85396,Salaried,Good,400514,24,Married,Urban,1,3,Yes,Undergraduate,0
+50,Male,10000,Salaried,Fair,438681,60,Married,Rural,3,2,Yes,Undergraduate,1
+39,Male,52601,Unemployed,Good,489978,60,Single,Urban,3,3,Yes,High School,1
+39,Male,22627,Salaried,Poor,154824,24,Single,Semi-Urban,1,1,No,Undergraduate,1
+23,Female,60777,Self-Employed,Good,138741,24,Married,Semi-Urban,4,3,Yes,High School,1
+56,Female,39561,Self-Employed,Good,68830,48,Married,Semi-Urban,0,1,No,Graduate,1
+37,Male,45546,Salaried,Fair,367188,24,Married,Urban,3,0,No,High School,0
+62,Female,19336,Self-Employed,Poor,386092,36,Married,Urban,1,1,No,Undergraduate,1
+57,Female,36471,Salaried,Fair,119202,12,Married,Urban,2,2,Yes,Graduate,0
+54,Male,46793,Salaried,Good,349189,24,Single,Semi-Urban,1,2,Yes,Undergraduate,0
+25,Male,72121,Salaried,Poor,267394,60,Married,Semi-Urban,4,2,Yes,Undergraduate,0
+54,Female,29108,Self-Employed,Good,252123,36,Single,Semi-Urban,0,0,Yes,Graduate,0
+35,Male,33986,Salaried,Poor,419653,60,Single,Semi-Urban,4,1,Yes,Undergraduate,1
+42,Male,63885,Salaried,Good,207699,36,Married,Urban,2,0,No,Graduate,0
+41,Female,27813,Salaried,Fair,327342,24,Married,Rural,2,3,Yes,Graduate,0
+29,Male,67847,Salaried,Fair,381665,12,Married,Semi-Urban,2,3,No,High School,0
+28,Male,44818,Self-Employed,Good,156471,60,Married,Urban,2,3,Yes,Undergraduate,0
+24,Male,51062,Self-Employed,Poor,341619,36,Single,Urban,1,3,No,High School,1
+38,Female,52350,Salaried,Good,286824,48,Married,Rural,2,2,No,Undergraduate,1
+54,Male,32675,Salaried,Good,69403,24,Single,Rural,2,1,No,Graduate,0
+33,Male,52797,Self-Employed,Fair,53681,12,Married,Urban,1,2,No,Undergraduate,0
+43,Male,29552,Salaried,Good,403699,24,Married,Semi-Urban,2,1,No,Undergraduate,0
+43,Male,34957,Self-Employed,Fair,431028,48,Married,Urban,4,1,No,High School,1
+51,Male,56173,Salaried,Good,405266,12,Married,Urban,4,0,Yes,Graduate,0
+59,Male,50867,Salaried,Good,165260,48,Married,Semi-Urban,3,3,Yes,High School,0
+59,Female,43500,Salaried,Good,223364,24,Married,Semi-Urban,4,1,Yes,High School,0
+29,Male,19825,Salaried,Good,155386,36,Single,Semi-Urban,0,3,Yes,Undergraduate,0
+48,Male,24816,Self-Employed,Fair,283378,24,Single,Urban,0,3,Yes,High School,1
+48,Male,50534,Salaried,Fair,448845,24,Married,Urban,0,3,Yes,Graduate,0
+55,Male,59642,Self-Employed,Poor,143246,24,Married,Urban,1,2,Yes,High School,1
+42,Male,22807,Unemployed,Poor,145864,60,Married,Urban,4,3,Yes,Undergraduate,1
+51,Female,28203,Salaried,Good,258886,48,Married,Urban,0,1,Yes,Graduate,0
+54,Male,47683,Self-Employed,Good,320561,48,Married,Urban,3,2,No,High School,0
+49,Male,47255,Salaried,Good,431032,48,Married,Urban,1,3,Yes,Undergraduate,0
+54,Male,12520,Salaried,Good,215837,60,Married,Urban,3,0,No,Undergraduate,1
+26,Female,48231,Self-Employed,Fair,386643,36,Married,Semi-Urban,4,3,Yes,Undergraduate,1
+40,Female,33032,Salaried,Good,443052,24,Married,Urban,2,3,No,Graduate,0
+25,Female,77820,Self-Employed,Good,295160,36,Married,Urban,3,2,No,Undergraduate,1
+56,Male,49983,Salaried,Poor,237646,60,Single,Semi-Urban,2,1,No,High School,1
+38,Female,53429,Self-Employed,Fair,309278,48,Married,Urban,1,3,No,Graduate,1
+49,Male,53947,Unemployed,Good,339819,24,Married,Semi-Urban,3,2,Yes,Graduate,1
+51,Male,20721,Unemployed,Good,306681,12,Single,Urban,3,2,No,Graduate,1
+50,Male,83877,Self-Employed,Good,221635,12,Single,Urban,1,1,No,Graduate,0
+27,Male,12541,Self-Employed,Poor,61332,36,Single,Urban,1,2,No,Undergraduate,1
+56,Female,60914,Self-Employed,Good,304817,48,Single,Urban,0,1,No,Undergraduate,0
+62,Female,57373,Self-Employed,Good,331321,12,Married,Semi-Urban,4,0,Yes,High School,1
+58,Male,35459,Salaried,Good,442704,36,Single,Rural,3,3,No,Undergraduate,0
+45,Female,58329,Salaried,Fair,270326,60,Single,Urban,3,2,Yes,Graduate,0
+50,Female,38648,Salaried,Good,249519,36,Married,Urban,1,0,Yes,High School,0
+52,Female,31490,Unemployed,Poor,311849,36,Married,Semi-Urban,1,2,Yes,Undergraduate,1
+56,Female,54391,Salaried,Poor,369248,36,Single,Urban,4,2,No,Undergraduate,1
+54,Female,24868,Salaried,Fair,396479,24,Married,Rural,1,0,Yes,Undergraduate,1
+42,Female,40514,Salaried,Good,427082,36,Married,Urban,2,2,Yes,High School,0
+53,Female,33116,Self-Employed,Poor,130730,36,Married,Rural,2,2,Yes,Undergraduate,0
+44,Male,38280,Self-Employed,Fair,448167,24,Married,Urban,2,0,No,Graduate,0
+54,Male,53654,Salaried,Good,287474,24,Married,Urban,2,2,No,Undergraduate,0
+24,Female,33112,Salaried,Fair,340477,60,Single,Rural,4,1,Yes,Graduate,1
+39,Male,41153,Self-Employed,Good,333817,48,Single,Semi-Urban,3,2,Yes,Graduate,0
+46,Female,34937,Salaried,Good,426565,12,Married,Semi-Urban,2,3,No,Graduate,1
+63,Male,73879,Salaried,Fair,90870,12,Single,Semi-Urban,1,2,No,Graduate,0
+52,Male,51852,Self-Employed,Good,303017,36,Married,Semi-Urban,2,3,No,Graduate,0
+24,Male,49401,Self-Employed,Fair,177536,60,Married,Urban,4,3,Yes,Graduate,1
+61,Male,58668,Salaried,Good,383245,36,Single,Semi-Urban,1,2,No,Undergraduate,0
+45,Female,33117,Self-Employed,Poor,334965,12,Single,Urban,2,0,Yes,High School,1
+53,Female,62185,Self-Employed,Poor,75494,24,Single,Rural,3,1,Yes,High School,0
+43,Female,51923,Salaried,Poor,149477,48,Single,Rural,1,1,Yes,Graduate,1
+44,Female,13782,Unemployed,Good,438227,60,Single,Urban,1,2,Yes,Undergraduate,1
+23,Male,16439,Self-Employed,Good,255232,24,Single,Urban,3,0,No,High School,1
+48,Male,33554,Self-Employed,Fair,424842,48,Married,Urban,1,0,Yes,Graduate,0
+63,Female,18579,Self-Employed,Good,423704,60,Single,Urban,2,1,Yes,Undergraduate,0
+23,Male,40234,Salaried,Good,444051,60,Divorced,Rural,1,0,Yes,Undergraduate,0
+47,Male,24725,Salaried,Fair,330790,12,Single,Urban,2,2,Yes,Graduate,1
+38,Male,43045,Salaried,Fair,173777,24,Married,Urban,3,2,Yes,High School,0
+61,Male,73234,Salaried,Poor,127360,60,Married,Rural,0,0,Yes,High School,1
+54,Female,44012,Salaried,Good,349479,60,Single,Rural,3,2,Yes,Graduate,0
+30,Female,38940,Unemployed,Good,381495,48,Married,Semi-Urban,2,3,No,Graduate,0
+64,Male,52764,Self-Employed,Good,427078,12,Divorced,Semi-Urban,4,1,No,Graduate,1
+60,Female,31071,Self-Employed,Poor,183501,36,Married,Semi-Urban,3,2,No,Graduate,1
+50,Female,61868,Unemployed,Fair,354094,12,Married,Rural,4,0,Yes,Undergraduate,1
+63,Male,54904,Self-Employed,Poor,110654,36,Divorced,Semi-Urban,4,1,No,Undergraduate,1
+47,Female,45777,Salaried,Poor,419566,24,Married,Semi-Urban,2,2,No,Graduate,1
+56,Female,48086,Salaried,Fair,422078,24,Married,Urban,2,1,No,High School,0
+46,Male,85834,Salaried,Fair,169975,60,Single,Urban,0,0,No,Graduate,0
+45,Male,63846,Self-Employed,Good,249215,24,Single,Semi-Urban,1,3,Yes,Graduate,0
+34,Male,88990,Salaried,Fair,403330,60,Married,Rural,3,3,No,Graduate,1
+28,Male,55640,Self-Employed,Fair,416378,12,Divorced,Rural,2,2,Yes,Undergraduate,1
+57,Male,15566,Salaried,Fair,152326,24,Married,Rural,3,3,Yes,Graduate,0
+41,Female,39756,Self-Employed,Poor,127527,12,Single,Semi-Urban,4,2,Yes,Graduate,1
+22,Male,10995,Self-Employed,Poor,398848,12,Married,Semi-Urban,1,1,Yes,Graduate,1
+29,Male,55566,Self-Employed,Fair,474315,24,Single,Rural,0,2,No,High School,1
+37,Female,59908,Unemployed,Fair,482601,12,Married,Semi-Urban,3,2,Yes,High School,1
+35,Female,27281,Self-Employed,Fair,216991,24,Married,Urban,1,2,Yes,Graduate,0
+33,Male,31887,Unemployed,Good,146952,24,Married,Urban,0,3,No,Graduate,1
+44,Male,47975,Unemployed,Good,372926,24,Single,Rural,3,2,Yes,Undergraduate,1
+36,Male,21037,Self-Employed,Fair,383260,36,Married,Urban,1,0,Yes,Undergraduate,1
+49,Female,19536,Self-Employed,Fair,401770,12,Single,Rural,2,2,No,Graduate,1
+55,Male,69772,Salaried,Good,483603,48,Single,Urban,3,1,No,High School,0
+23,Male,47294,Salaried,Poor,196895,24,Married,Semi-Urban,1,0,Yes,Undergraduate,1
+53,Female,33837,Self-Employed,Good,96015,12,Married,Semi-Urban,0,1,No,Undergraduate,0
+44,Male,11157,Salaried,Good,152877,60,Married,Semi-Urban,1,1,Yes,Undergraduate,0
+43,Female,62047,Salaried,Fair,327483,24,Single,Urban,2,1,Yes,High School,1
+46,Female,31309,Unemployed,Good,184563,24,Married,Rural,3,0,Yes,Undergraduate,1
+43,Male,82213,Unemployed,Good,443922,48,Married,Semi-Urban,3,0,Yes,Graduate,1
+43,Female,62186,Self-Employed,Good,147493,36,Single,Urban,3,3,No,Graduate,0
+63,Male,28837,Salaried,Fair,196800,36,Single,Semi-Urban,2,0,No,Undergraduate,0
+27,Female,30690,Salaried,Good,450213,24,Married,Urban,0,2,Yes,Graduate,0
+36,Female,79437,Salaried,Fair,241480,12,Married,Urban,3,1,Yes,Undergraduate,0
+64,Female,43314,Salaried,Fair,441670,60,Single,Urban,0,3,No,High School,1
+58,Male,34733,Salaried,Good,481739,60,Divorced,Rural,1,0,Yes,Undergraduate,0
+54,Female,45554,Salaried,Poor,171648,12,Single,Semi-Urban,0,1,Yes,High School,0
+29,Female,34641,Unemployed,Good,337307,24,Single,Semi-Urban,0,0,No,Graduate,1
+26,Male,49820,Self-Employed,Poor,198790,60,Married,Urban,3,3,No,High School,1
+60,Female,43483,Salaried,Fair,137508,36,Married,Urban,4,0,No,Undergraduate,1
+25,Male,62510,Salaried,Poor,264839,12,Married,Rural,4,0,Yes,Graduate,0
+27,Male,37228,Salaried,Good,351763,48,Married,Semi-Urban,2,1,No,Undergraduate,0
+53,Male,27303,Salaried,Fair,324270,24,Single,Rural,2,2,Yes,Graduate,0
+51,Male,38020,Unemployed,Good,114926,12,Married,Urban,4,0,Yes,Undergraduate,0
+56,Male,37898,Salaried,Good,90633,60,Married,Urban,1,3,Yes,Undergraduate,0
+61,Female,43449,Salaried,Fair,258726,24,Divorced,Rural,3,0,Yes,Graduate,1
+37,Male,57690,Salaried,Good,53317,36,Married,Semi-Urban,3,0,Yes,Undergraduate,0
+34,Female,56598,Salaried,Fair,357124,24,Married,Urban,1,2,Yes,Undergraduate,0
+63,Male,68993,Self-Employed,Good,356259,24,Married,Urban,1,1,Yes,Graduate,0
+51,Female,28770,Self-Employed,Good,242718,36,Single,Rural,4,3,No,Graduate,0
+40,Female,52774,Self-Employed,Fair,355302,36,Single,Urban,2,1,Yes,Graduate,0
+38,Male,59546,Salaried,Good,237035,24,Married,Semi-Urban,1,1,Yes,Undergraduate,0
+40,Female,31515,Self-Employed,Fair,490847,36,Married,Urban,2,1,Yes,High School,0
+49,Male,40847,Self-Employed,Fair,230388,12,Single,Urban,0,0,Yes,High School,1
+47,Female,10000,Unemployed,Poor,417508,36,Single,Rural,3,2,No,Undergraduate,1
+58,Male,63137,Salaried,Good,327648,36,Divorced,Urban,4,0,Yes,Undergraduate,0
+47,Female,40690,Salaried,Fair,249665,24,Single,Semi-Urban,3,3,No,Graduate,1
+44,Male,61131,Self-Employed,Poor,469876,12,Single,Rural,4,2,Yes,Undergraduate,1
+30,Female,49120,Self-Employed,Fair,349340,48,Married,Urban,0,1,Yes,Graduate,0
+33,Female,41296,Salaried,Fair,378082,48,Married,Urban,3,2,No,Graduate,1
+22,Male,13143,Salaried,Fair,451821,60,Married,Semi-Urban,0,3,No,Undergraduate,1
+22,Male,16700,Salaried,Fair,369532,36,Single,Urban,4,0,Yes,Graduate,1
+55,Male,10000,Unemployed,Fair,262369,36,Single,Urban,1,0,No,Undergraduate,1
+53,Male,33747,Salaried,Good,105501,12,Married,Urban,3,1,Yes,High School,0
+46,Female,90564,Unemployed,Good,234381,48,Married,Semi-Urban,0,0,No,Graduate,0
+61,Male,19241,Salaried,Poor,77043,60,Married,Semi-Urban,3,0,No,Graduate,1
+22,Male,10000,Unemployed,Good,83635,12,Divorced,Semi-Urban,3,3,No,High School,1
+37,Male,64253,Self-Employed,Fair,260387,36,Single,Urban,3,2,No,Undergraduate,1
+60,Female,92274,Salaried,Good,130691,48,Single,Semi-Urban,2,0,Yes,Graduate,0
+26,Male,50958,Unemployed,Fair,345276,60,Single,Rural,0,3,No,Graduate,1
+43,Male,50774,Salaried,Good,327510,24,Divorced,Semi-Urban,0,3,Yes,Undergraduate,0
+50,Male,38802,Unemployed,Good,143944,48,Single,Semi-Urban,3,1,Yes,Undergraduate,1
+24,Male,10000,Self-Employed,Poor,253179,60,Single,Semi-Urban,1,3,Yes,Graduate,1
+33,Female,15985,Salaried,Poor,427411,12,Married,Rural,3,1,Yes,Graduate,0
+47,Male,38664,Self-Employed,Fair,89236,24,Married,Rural,2,0,No,High School,0
+37,Male,34830,Unemployed,Fair,316294,60,Married,Urban,4,1,Yes,Undergraduate,1
+58,Female,42696,Salaried,Fair,423513,60,Married,Urban,2,3,Yes,High School,1
+43,Female,61586,Self-Employed,Fair,331567,36,Divorced,Urban,1,2,Yes,Undergraduate,0
+50,Male,33363,Self-Employed,Fair,54137,48,Married,Urban,3,2,Yes,High School,1
+35,Female,61994,Self-Employed,Good,79992,36,Single,Urban,0,0,No,Graduate,0
+49,Female,33494,Salaried,Fair,422684,24,Married,Rural,3,0,Yes,Undergraduate,0
+26,Male,65764,Salaried,Fair,165140,60,Married,Urban,1,2,No,Graduate,0
+51,Female,46727,Salaried,Poor,225993,36,Divorced,Semi-Urban,0,1,No,Undergraduate,0
+26,Female,36283,Self-Employed,Good,171225,48,Married,Semi-Urban,2,0,No,Undergraduate,1
+33,Male,46385,Salaried,Fair,379061,24,Married,Urban,4,3,Yes,Graduate,1
+37,Male,39129,Unemployed,Fair,385834,12,Married,Rural,4,0,No,High School,1
+47,Male,47262,Salaried,Good,346379,36,Single,Rural,3,1,Yes,High School,1
+47,Female,60162,Self-Employed,Good,260047,24,Married,Urban,2,0,No,Graduate,0
+42,Female,43255,Salaried,Good,69122,12,Single,Urban,1,3,Yes,Undergraduate,0
+60,Female,37608,Salaried,Good,336100,36,Single,Urban,4,3,Yes,Graduate,1
+57,Male,22529,Salaried,Good,113879,24,Single,Semi-Urban,2,3,Yes,Graduate,0
+54,Female,56583,Salaried,Fair,108560,24,Single,Urban,3,1,No,High School,0
+51,Female,51965,Self-Employed,Fair,422454,36,Married,Semi-Urban,0,1,Yes,Graduate,0
+58,Male,21361,Unemployed,Fair,249757,24,Married,Rural,3,3,Yes,High School,1
+44,Male,61709,Self-Employed,Poor,467876,60,Single,Urban,3,3,Yes,Graduate,1
+31,Female,21036,Unemployed,Good,287268,36,Married,Rural,2,1,No,Undergraduate,1
+26,Male,65584,Unemployed,Good,313312,24,Married,Urban,4,1,No,Undergraduate,0
+57,Female,58757,Self-Employed,Fair,357268,12,Married,Rural,2,1,Yes,Graduate,0
+55,Male,53393,Self-Employed,Good,216969,12,Single,Urban,0,2,No,Graduate,0
+52,Male,37460,Self-Employed,Good,196104,60,Married,Semi-Urban,2,1,Yes,High School,0
+31,Male,56515,Salaried,Good,364941,36,Married,Urban,1,3,Yes,Undergraduate,0
+40,Male,66527,Self-Employed,Good,347438,24,Single,Rural,3,2,No,Graduate,0
+53,Female,56847,Salaried,Poor,487043,24,Single,Semi-Urban,4,1,Yes,Undergraduate,1
+22,Male,31594,Self-Employed,Good,315660,12,Married,Urban,0,3,Yes,Graduate,1
+26,Female,50348,Self-Employed,Fair,200823,60,Married,Semi-Urban,3,0,Yes,Graduate,0
+25,Male,67640,Salaried,Good,80373,12,Single,Urban,2,2,Yes,Undergraduate,0
+37,Female,88981,Salaried,Fair,172026,12,Divorced,Semi-Urban,1,3,Yes,Graduate,0
+45,Male,40895,Unemployed,Good,80270,60,Single,Rural,2,0,Yes,High School,1
+37,Female,62157,Self-Employed,Fair,453602,36,Married,Urban,3,3,Yes,Undergraduate,0
+23,Female,67689,Salaried,Good,282931,24,Married,Urban,0,1,Yes,High School,0
+49,Male,28751,Self-Employed,Good,245889,36,Single,Urban,4,1,Yes,Undergraduate,0
+53,Male,80641,Self-Employed,Fair,115184,48,Single,Semi-Urban,3,0,Yes,High School,0
+48,Female,23696,Salaried,Good,260765,48,Married,Urban,0,1,Yes,Undergraduate,0
+41,Female,61179,Unemployed,Good,87879,48,Married,Urban,3,3,No,Undergraduate,0
+45,Male,51106,Self-Employed,Good,361741,60,Single,Urban,1,0,Yes,High School,0
+33,Female,46111,Salaried,Poor,482348,12,Married,Urban,2,3,No,Undergraduate,1
+56,Female,95936,Self-Employed,Good,53626,36,Married,Rural,4,3,No,Graduate,0
+54,Female,38974,Unemployed,Fair,135936,24,Married,Urban,0,3,No,Undergraduate,1
+54,Female,38653,Salaried,Good,284873,48,Married,Semi-Urban,4,1,Yes,High School,0
+64,Female,71629,Salaried,Good,131515,36,Married,Semi-Urban,4,1,Yes,Undergraduate,0
+58,Male,60236,Salaried,Good,258137,48,Single,Semi-Urban,4,3,Yes,Undergraduate,0
+33,Male,70641,Self-Employed,Poor,105390,48,Married,Urban,0,2,No,Undergraduate,0
+24,Male,47337,Self-Employed,Good,459861,24,Married,Semi-Urban,0,3,Yes,High School,0
+22,Female,51338,Self-Employed,Good,273032,60,Married,Rural,4,3,No,Graduate,0
+54,Female,83018,Unemployed,Good,104144,12,Married,Urban,2,0,No,Undergraduate,0
+61,Male,28280,Self-Employed,Good,194454,60,Married,Urban,3,3,Yes,Graduate,0
+31,Female,42942,Salaried,Good,54025,36,Married,Urban,4,1,Yes,Undergraduate,0
+64,Female,60965,Salaried,Fair,486442,60,Single,Urban,1,0,No,Undergraduate,0
+50,Female,41082,Salaried,Good,391524,36,Married,Urban,4,2,Yes,Graduate,0
+34,Male,33597,Salaried,Good,304043,36,Married,Semi-Urban,0,0,Yes,Graduate,1
+33,Male,57369,Self-Employed,Fair,168910,12,Married,Urban,3,2,No,Undergraduate,1
+52,Male,71716,Unemployed,Good,146055,24,Married,Semi-Urban,1,0,Yes,Graduate,0
+23,Male,42183,Salaried,Good,438333,12,Single,Semi-Urban,3,0,No,Graduate,1
+56,Male,41628,Self-Employed,Good,255782,60,Married,Urban,3,2,No,High School,0
+44,Male,32046,Self-Employed,Fair,446659,36,Divorced,Semi-Urban,1,1,No,Graduate,1
+38,Male,39080,Salaried,Good,333539,48,Married,Urban,4,1,Yes,Undergraduate,0
+47,Male,66672,Salaried,Fair,322869,48,Single,Rural,4,1,Yes,High School,0
+29,Male,46621,Salaried,Good,83461,36,Married,Urban,4,0,Yes,Graduate,0
+50,Female,28900,Salaried,Fair,308072,12,Single,Semi-Urban,2,3,Yes,Graduate,0
+47,Male,50247,Unemployed,Good,91115,24,Married,Rural,4,0,Yes,Undergraduate,1
+31,Female,66023,Salaried,Fair,160084,12,Married,Urban,1,3,Yes,Undergraduate,0
+47,Female,33762,Salaried,Poor,395876,36,Single,Urban,2,3,Yes,High School,1
+55,Male,18427,Salaried,Fair,391701,36,Single,Semi-Urban,4,1,Yes,High School,1
+62,Male,88816,Unemployed,Good,383404,24,Married,Urban,2,3,No,Undergraduate,0
+28,Male,17429,Salaried,Good,209762,60,Married,Rural,1,0,Yes,Graduate,0
+25,Female,37819,Salaried,Good,313551,60,Married,Rural,4,0,Yes,Graduate,1
+32,Female,49642,Salaried,Good,123568,24,Single,Urban,0,1,No,Graduate,0
+50,Male,39551,Salaried,Good,108560,60,Married,Urban,1,2,No,Graduate,0
+57,Female,43501,Salaried,Fair,490556,48,Married,Urban,3,0,Yes,Undergraduate,1
+46,Male,56536,Self-Employed,Good,198866,60,Single,Urban,3,3,Yes,Undergraduate,0
+42,Male,10000,Salaried,Good,200953,60,Single,Semi-Urban,1,0,Yes,Graduate,0
+57,Female,19662,Salaried,Fair,267364,60,Single,Semi-Urban,3,0,No,High School,1
+31,Male,45885,Self-Employed,Fair,286770,48,Single,Urban,1,0,No,Graduate,0
+58,Female,36915,Salaried,Good,276024,60,Single,Urban,0,2,No,Graduate,0
+30,Male,47588,Salaried,Poor,230775,48,Married,Urban,1,3,Yes,Undergraduate,1
+45,Female,49553,Salaried,Good,487570,24,Married,Urban,4,1,Yes,Graduate,0
+56,Male,10000,Unemployed,Fair,141288,12,Single,Rural,4,0,Yes,Graduate,1
+56,Male,70472,Salaried,Fair,431164,24,Married,Urban,2,3,No,Graduate,0
+57,Female,35034,Unemployed,Fair,411445,12,Divorced,Rural,3,3,No,Graduate,0
+39,Male,27689,Self-Employed,Fair,299836,24,Married,Semi-Urban,3,1,No,Undergraduate,1
+60,Female,49167,Salaried,Good,64390,12,Married,Semi-Urban,1,0,Yes,High School,0
+53,Female,47143,Unemployed,Good,268547,12,Divorced,Urban,3,2,Yes,Graduate,0
+45,Female,68933,Salaried,Fair,77307,36,Single,Semi-Urban,4,3,Yes,Graduate,0
+44,Female,50437,Salaried,Good,277436,12,Married,Semi-Urban,0,1,No,Undergraduate,0
+53,Female,68162,Self-Employed,Poor,275121,12,Single,Semi-Urban,1,2,No,High School,1
+58,Female,26236,Self-Employed,Good,301063,36,Single,Urban,3,3,Yes,Graduate,1
+33,Female,47837,Self-Employed,Good,74502,60,Married,Urban,4,0,Yes,Graduate,0
+34,Female,22705,Salaried,Good,72486,60,Married,Semi-Urban,2,3,Yes,Undergraduate,0
+44,Male,46953,Salaried,Good,423957,36,Single,Urban,3,2,Yes,Undergraduate,0
+46,Male,42714,Self-Employed,Fair,219330,48,Single,Urban,0,2,No,Graduate,0
+56,Female,41854,Salaried,Fair,238788,12,Married,Rural,0,0,Yes,Undergraduate,0
+62,Male,42029,Salaried,Fair,278300,12,Single,Urban,3,0,No,Graduate,0
+51,Male,59727,Salaried,Poor,153920,36,Single,Urban,3,1,Yes,Undergraduate,1
+38,Male,12852,Salaried,Poor,262566,36,Married,Urban,4,0,No,Undergraduate,1
+41,Male,27004,Unemployed,Poor,394912,48,Single,Semi-Urban,3,1,Yes,High School,1
+46,Female,44188,Salaried,Good,453964,60,Married,Urban,2,2,No,Undergraduate,1
+43,Female,21426,Unemployed,Fair,112785,24,Married,Semi-Urban,4,2,Yes,Graduate,1
+34,Male,45922,Salaried,Good,126050,60,Single,Urban,1,3,Yes,Graduate,0
+40,Male,43982,Self-Employed,Good,72738,12,Single,Urban,2,3,Yes,High School,0
+57,Female,16924,Salaried,Fair,124231,36,Single,Semi-Urban,4,1,Yes,Graduate,1
+33,Male,15936,Salaried,Good,123606,48,Married,Urban,4,0,Yes,Graduate,0
+62,Female,10000,Salaried,Good,353806,60,Married,Rural,0,0,Yes,Graduate,1
+40,Male,20586,Salaried,Good,430457,48,Married,Urban,4,3,No,Undergraduate,1
+33,Male,45286,Salaried,Good,277369,60,Married,Urban,2,2,Yes,Undergraduate,0
+30,Female,48123,Unemployed,Poor,327267,12,Married,Urban,3,1,No,Graduate,1
+28,Male,49037,Self-Employed,Good,206688,24,Single,Urban,2,2,No,Graduate,0
+49,Female,29441,Salaried,Good,323326,48,Married,Rural,1,2,Yes,High School,0
+35,Female,44633,Salaried,Good,402513,48,Single,Rural,4,0,No,Undergraduate,1
+52,Male,52944,Salaried,Good,212403,24,Married,Urban,4,1,Yes,Undergraduate,0
+40,Female,19639,Self-Employed,Poor,227170,48,Single,Semi-Urban,4,2,Yes,High School,1
+37,Female,47466,Self-Employed,Good,76128,48,Married,Semi-Urban,4,3,Yes,High School,0
+26,Male,58129,Unemployed,Fair,81556,60,Married,Urban,0,3,No,Graduate,1
+56,Female,35184,Salaried,Fair,308470,60,Married,Urban,0,0,Yes,High School,1
+33,Female,66244,Salaried,Poor,202948,24,Married,Rural,3,3,Yes,Graduate,1
+46,Female,35651,Salaried,Fair,190021,12,Single,Rural,4,3,Yes,Graduate,1
+42,Female,27798,Self-Employed,Poor,101962,48,Married,Rural,1,2,No,High School,1
+57,Male,56136,Self-Employed,Good,140054,12,Single,Semi-Urban,3,3,Yes,Graduate,0
+44,Female,85665,Self-Employed,Good,252278,24,Divorced,Semi-Urban,4,3,No,Graduate,0
+37,Female,46707,Self-Employed,Good,74099,24,Single,Urban,0,2,No,Graduate,0
+60,Female,57698,Salaried,Poor,285943,60,Married,Urban,1,0,No,Undergraduate,1
+63,Female,34825,Self-Employed,Good,455932,48,Divorced,Urban,3,0,No,Graduate,1
+60,Female,20167,Salaried,Good,233683,36,Married,Semi-Urban,1,1,No,Undergraduate,0
+35,Male,48325,Self-Employed,Good,219957,24,Married,Semi-Urban,4,3,Yes,High School,1
+52,Female,51487,Salaried,Good,365288,48,Single,Rural,2,2,Yes,Undergraduate,0
+26,Female,37841,Salaried,Good,246292,12,Single,Rural,1,1,Yes,Graduate,0
+56,Female,57621,Unemployed,Poor,57837,60,Married,Rural,1,0,Yes,High School,1
+44,Female,31918,Unemployed,Good,230427,12,Married,Rural,0,0,Yes,Graduate,0
+50,Male,26958,Self-Employed,Fair,228371,24,Married,Urban,4,2,Yes,Graduate,0
+64,Male,66212,Salaried,Fair,462375,24,Married,Semi-Urban,1,1,Yes,Graduate,0
+32,Male,66306,Self-Employed,Good,437356,12,Married,Semi-Urban,4,1,No,Undergraduate,0
+39,Male,32313,Salaried,Good,428824,24,Divorced,Urban,0,2,Yes,Graduate,0
+33,Female,79377,Unemployed,Good,298003,48,Divorced,Rural,4,2,No,Graduate,0
+30,Female,39257,Salaried,Good,418946,24,Single,Rural,0,1,Yes,Graduate,0
+31,Female,46695,Unemployed,Fair,152413,60,Married,Urban,0,0,No,Graduate,1
+38,Male,43306,Unemployed,Good,101012,48,Single,Urban,3,3,No,Undergraduate,0
+59,Female,55475,Self-Employed,Good,180193,36,Divorced,Semi-Urban,4,0,Yes,High School,1
+28,Male,50428,Salaried,Fair,268168,24,Single,Semi-Urban,2,2,Yes,Undergraduate,0
+34,Male,50159,Salaried,Poor,198178,24,Married,Rural,3,1,Yes,Graduate,1
+61,Female,24608,Unemployed,Poor,108123,60,Married,Urban,0,1,Yes,Graduate,1
+63,Female,11228,Salaried,Poor,161825,60,Married,Urban,2,3,No,High School,1
+30,Male,67843,Unemployed,Fair,58720,12,Single,Urban,1,1,No,Graduate,1
+48,Male,34091,Salaried,Good,218733,12,Single,Urban,1,3,Yes,High School,0
+23,Male,44019,Salaried,Fair,296103,12,Single,Urban,3,0,Yes,Graduate,1
+26,Male,51535,Unemployed,Good,274970,60,Married,Rural,2,0,Yes,High School,1
+50,Female,77580,Self-Employed,Fair,274866,12,Married,Urban,4,1,Yes,Graduate,0
+58,Male,48227,Self-Employed,Fair,464336,12,Married,Urban,2,1,No,Graduate,0
+59,Male,37104,Self-Employed,Good,200862,36,Married,Urban,3,2,Yes,Undergraduate,0
+40,Male,34529,Salaried,Fair,108655,12,Married,Urban,4,2,Yes,Undergraduate,0
+29,Male,44252,Self-Employed,Poor,240715,24,Single,Rural,4,1,Yes,Graduate,1
+22,Male,26812,Salaried,Good,143448,60,Married,Semi-Urban,1,1,Yes,Undergraduate,0
+43,Male,45577,Unemployed,Poor,228446,48,Single,Semi-Urban,2,0,No,Undergraduate,1
+38,Male,43959,Unemployed,Good,223979,36,Married,Urban,4,1,Yes,Graduate,1
+28,Male,77830,Salaried,Fair,231143,60,Married,Urban,3,2,No,Graduate,0
+46,Female,43327,Self-Employed,Fair,170507,60,Married,Urban,1,0,No,Undergraduate,1
+25,Male,10000,Self-Employed,Fair,346956,24,Single,Urban,4,3,Yes,Graduate,1
+57,Female,98470,Salaried,Poor,361714,12,Married,Rural,2,2,Yes,Undergraduate,1
+27,Male,64136,Unemployed,Poor,363045,24,Single,Urban,1,2,No,Graduate,1
+52,Female,86646,Salaried,Fair,110186,12,Married,Semi-Urban,2,0,No,Graduate,0
+40,Female,21853,Salaried,Good,172066,12,Single,Urban,2,3,No,Graduate,1
+60,Female,40563,Salaried,Poor,440508,60,Single,Semi-Urban,2,2,Yes,Undergraduate,1
+48,Female,58488,Salaried,Good,231323,12,Married,Rural,1,1,No,Graduate,0
+31,Male,55727,Self-Employed,Poor,246243,36,Single,Semi-Urban,4,2,Yes,Graduate,0
+47,Male,51138,Self-Employed,Good,86160,36,Married,Semi-Urban,0,0,No,Graduate,0
+40,Male,10000,Self-Employed,Good,69156,36,Single,Rural,4,0,No,High School,1
+60,Female,10751,Self-Employed,Fair,126208,60,Married,Semi-Urban,1,0,Yes,Graduate,1
+24,Male,75350,Salaried,Good,199001,24,Married,Urban,0,2,No,Undergraduate,0
+34,Male,78906,Salaried,Good,281226,48,Single,Urban,0,3,Yes,Graduate,0
+49,Female,42866,Salaried,Good,497421,12,Single,Semi-Urban,0,1,No,Graduate,0
+41,Female,72808,Salaried,Good,291766,48,Married,Semi-Urban,3,0,Yes,Undergraduate,0
+49,Female,24535,Self-Employed,Good,245413,24,Single,Urban,1,3,No,Undergraduate,0
+29,Female,29111,Salaried,Good,407521,24,Married,Urban,3,1,Yes,High School,0
+62,Female,22954,Salaried,Good,355007,60,Married,Rural,0,0,No,High School,0
+60,Male,28001,Salaried,Good,262909,36,Single,Urban,3,1,Yes,Undergraduate,0
+22,Male,59453,Unemployed,Fair,115439,36,Married,Urban,3,1,Yes,Undergraduate,1
+24,Male,27752,Unemployed,Good,188266,24,Married,Urban,1,3,Yes,Undergraduate,1
+34,Male,89794,Self-Employed,Poor,252459,60,Single,Rural,2,1,No,Graduate,1
+49,Female,54201,Unemployed,Poor,171361,60,Married,Urban,3,0,Yes,High School,1
+46,Male,66690,Self-Employed,Good,262986,12,Single,Semi-Urban,3,3,Yes,Undergraduate,0
+54,Female,54798,Self-Employed,Fair,247286,36,Married,Urban,0,2,Yes,Undergraduate,1
+59,Male,69285,Salaried,Poor,408320,24,Married,Semi-Urban,0,2,No,Graduate,0
+27,Female,27640,Self-Employed,Poor,79777,48,Married,Rural,0,3,Yes,Graduate,1
+53,Female,73938,Self-Employed,Fair,306427,36,Single,Urban,4,2,Yes,High School,1
+42,Male,47818,Self-Employed,Good,207255,12,Single,Semi-Urban,3,1,Yes,Graduate,0
+37,Male,69185,Self-Employed,Fair,470661,60,Married,Urban,0,0,Yes,Graduate,1
+42,Male,16208,Salaried,Fair,248110,24,Married,Urban,1,1,Yes,Graduate,0
+32,Male,48611,Self-Employed,Fair,399345,36,Divorced,Rural,4,3,Yes,High School,0
+58,Male,47904,Unemployed,Good,459414,48,Married,Urban,2,0,No,Graduate,0
+57,Male,32615,Salaried,Poor,464627,12,Single,Semi-Urban,3,3,No,High School,1
+56,Male,51262,Self-Employed,Poor,231649,12,Married,Urban,3,3,Yes,Graduate,1
+40,Female,75792,Salaried,Good,328011,36,Single,Urban,1,3,Yes,High School,0
+41,Female,31076,Self-Employed,Good,112501,48,Married,Urban,2,1,No,Undergraduate,0
+39,Female,64237,Self-Employed,Good,195338,12,Single,Semi-Urban,2,0,Yes,Graduate,0
+62,Male,22451,Salaried,Poor,351566,24,Single,Urban,4,0,No,Undergraduate,1
+35,Female,87188,Self-Employed,Fair,216280,12,Married,Semi-Urban,3,0,Yes,Graduate,0
+36,Male,60692,Salaried,Fair,171544,48,Married,Urban,0,1,Yes,Graduate,0
+52,Male,79502,Self-Employed,Good,474429,60,Single,Urban,1,2,Yes,High School,0
+22,Female,58441,Salaried,Fair,188439,60,Single,Semi-Urban,1,1,No,Graduate,1
+24,Male,52812,Self-Employed,Good,305230,36,Married,Rural,1,1,Yes,Graduate,1
+37,Female,60858,Salaried,Fair,85362,48,Married,Urban,1,3,Yes,Graduate,0
+44,Female,42271,Self-Employed,Fair,300449,12,Single,Semi-Urban,0,0,Yes,Graduate,0
+32,Male,12643,Salaried,Poor,363732,12,Married,Urban,0,0,No,High School,1
+33,Male,53947,Unemployed,Poor,219357,60,Single,Semi-Urban,4,2,No,Graduate,1
+31,Male,29889,Unemployed,Poor,176683,60,Married,Rural,3,2,Yes,High School,1
+53,Female,22966,Unemployed,Good,306157,24,Single,Rural,0,3,Yes,High School,1
+37,Male,57725,Self-Employed,Fair,255827,60,Divorced,Semi-Urban,4,0,No,Graduate,0
+29,Male,39417,Self-Employed,Fair,252918,24,Divorced,Urban,2,2,Yes,Graduate,0
+59,Male,65554,Salaried,Poor,348451,12,Married,Rural,3,2,Yes,High School,1
+33,Female,29221,Salaried,Good,392424,24,Single,Semi-Urban,0,0,Yes,Graduate,0
+45,Male,35583,Salaried,Good,463083,24,Married,Urban,2,1,No,Graduate,0
+49,Male,68005,Self-Employed,Good,368667,36,Single,Urban,4,2,Yes,Graduate,0
+29,Female,50596,Unemployed,Fair,449594,60,Married,Rural,0,0,No,Undergraduate,1
+49,Female,15453,Salaried,Good,265757,24,Married,Rural,0,2,Yes,Undergraduate,1
+57,Male,50155,Unemployed,Good,157669,12,Divorced,Urban,2,3,Yes,Graduate,1
+47,Male,74624,Self-Employed,Good,258030,48,Married,Semi-Urban,0,2,No,Graduate,0
+29,Male,35428,Self-Employed,Good,208998,24,Single,Rural,1,0,Yes,High School,0
+49,Female,56961,Salaried,Poor,153215,60,Single,Urban,0,2,Yes,Undergraduate,0
+49,Male,28012,Salaried,Good,148707,36,Single,Urban,3,3,No,Undergraduate,0
+58,Male,42264,Self-Employed,Fair,456396,12,Married,Semi-Urban,2,3,No,Undergraduate,1
+62,Female,66796,Self-Employed,Fair,142837,36,Married,Urban,3,2,No,Graduate,0
+57,Female,49384,Salaried,Poor,430214,48,Single,Urban,4,2,No,Undergraduate,1
+48,Male,70785,Self-Employed,Good,480147,24,Married,Semi-Urban,3,3,No,Graduate,1
+38,Female,53506,Unemployed,Poor,467230,24,Married,Rural,1,3,Yes,Graduate,1
+30,Female,89374,Self-Employed,Fair,295847,60,Married,Semi-Urban,1,1,Yes,Undergraduate,0
+54,Male,13701,Unemployed,Poor,277544,24,Married,Semi-Urban,3,1,No,Graduate,1
+41,Male,40656,Salaried,Poor,392016,12,Single,Urban,4,3,Yes,High School,1
+34,Female,23309,Salaried,Good,399880,48,Married,Urban,0,2,No,Graduate,1
+49,Male,24675,Self-Employed,Good,317614,36,Single,Semi-Urban,1,0,No,High School,0
+50,Male,24856,Salaried,Good,277467,48,Married,Urban,3,2,Yes,High School,0
+34,Male,48354,Salaried,Fair,196025,24,Married,Rural,3,2,No,Graduate,1
+56,Female,49526,Salaried,Good,285652,36,Married,Urban,3,1,Yes,Undergraduate,0
+27,Male,53549,Salaried,Good,481723,60,Married,Urban,0,1,Yes,Graduate,0
+39,Male,22538,Salaried,Fair,405113,48,Married,Urban,2,1,No,High School,1
+26,Male,38515,Salaried,Good,141493,36,Single,Rural,4,3,Yes,Undergraduate,0
+46,Male,25714,Salaried,Good,318667,36,Married,Urban,2,3,Yes,Undergraduate,0
+23,Female,63717,Salaried,Good,267995,36,Married,Urban,4,2,Yes,Undergraduate,0
+31,Female,27594,Self-Employed,Good,238262,12,Married,Urban,4,2,No,Graduate,0
+51,Male,40725,Self-Employed,Good,490977,48,Married,Rural,3,0,No,Graduate,1
+26,Male,56206,Self-Employed,Fair,343313,36,Divorced,Urban,1,2,No,Graduate,1
+54,Female,32687,Salaried,Fair,95641,48,Married,Urban,3,2,No,Undergraduate,0
+22,Male,58877,Salaried,Poor,204062,36,Married,Urban,0,1,Yes,Undergraduate,1
+39,Male,76921,Self-Employed,Fair,79661,60,Married,Semi-Urban,4,1,No,Undergraduate,0
+53,Female,48794,Self-Employed,Fair,194491,60,Divorced,Urban,1,1,No,Graduate,0
+32,Female,63032,Salaried,Good,326601,60,Married,Urban,4,1,Yes,Undergraduate,0
+42,Male,10000,Salaried,Poor,379744,24,Single,Urban,4,1,Yes,Graduate,1
+47,Male,36418,Unemployed,Poor,153619,36,Married,Semi-Urban,3,0,No,High School,1
+46,Male,48698,Salaried,Poor,388246,24,Divorced,Semi-Urban,1,0,No,High School,1
+43,Male,23940,Salaried,Fair,83085,48,Single,Semi-Urban,1,0,No,Graduate,1
+48,Male,49152,Self-Employed,Good,147064,24,Single,Rural,4,1,No,Graduate,0
+34,Male,66198,Salaried,Good,231726,48,Married,Rural,1,3,Yes,Graduate,0
+54,Male,10000,Salaried,Good,449346,48,Married,Urban,1,1,No,Undergraduate,1
+55,Female,21218,Salaried,Poor,155723,48,Married,Semi-Urban,3,1,Yes,Undergraduate,1
+62,Female,48696,Self-Employed,Fair,183114,24,Married,Semi-Urban,2,0,Yes,Undergraduate,0
+56,Male,54208,Salaried,Fair,382278,36,Married,Rural,0,1,No,Graduate,1
+22,Male,59761,Salaried,Good,355126,24,Married,Urban,2,0,Yes,Undergraduate,0
+42,Female,47217,Salaried,Poor,377329,36,Single,Semi-Urban,1,1,No,Undergraduate,1
+27,Male,54230,Self-Employed,Good,83477,36,Married,Urban,4,2,Yes,Graduate,0
+49,Male,63069,Salaried,Good,164161,48,Married,Rural,0,3,Yes,Undergraduate,0
+38,Female,36710,Unemployed,Good,364853,24,Married,Urban,0,3,Yes,Graduate,1
+26,Male,32828,Salaried,Fair,209788,36,Divorced,Urban,4,0,Yes,Undergraduate,0
+52,Female,41629,Unemployed,Fair,390281,60,Married,Urban,0,2,Yes,High School,1
+26,Female,48989,Unemployed,Poor,348162,36,Single,Urban,4,3,Yes,Graduate,1
+59,Male,31834,Salaried,Good,189133,60,Married,Semi-Urban,0,0,No,High School,0
+24,Male,37124,Salaried,Fair,189681,24,Married,Urban,2,1,Yes,Undergraduate,0
+44,Male,52954,Salaried,Fair,347515,24,Married,Urban,0,1,Yes,Graduate,1
+58,Female,48155,Salaried,Good,291422,24,Married,Rural,3,2,Yes,Undergraduate,1
+58,Female,41293,Self-Employed,Poor,395165,36,Single,Urban,4,3,No,Undergraduate,1
+31,Female,10178,Salaried,Fair,464021,12,Single,Semi-Urban,0,1,Yes,Graduate,1
+31,Male,44929,Salaried,Fair,320001,36,Married,Urban,4,0,No,Graduate,0
+40,Female,25599,Salaried,Poor,192692,36,Divorced,Urban,3,1,No,Graduate,1
+38,Female,64661,Unemployed,Fair,58177,48,Married,Rural,0,1,Yes,Graduate,1
+42,Female,38825,Salaried,Good,473327,48,Divorced,Semi-Urban,0,3,Yes,Graduate,0
+35,Female,25075,Salaried,Fair,301842,36,Divorced,Urban,3,3,No,Graduate,1
+30,Female,43769,Salaried,Good,400722,60,Married,Rural,3,0,No,Graduate,1
+22,Female,70413,Unemployed,Good,139941,48,Married,Rural,3,2,No,High School,0
+34,Female,57616,Self-Employed,Good,308121,36,Married,Rural,4,2,Yes,Graduate,0
+25,Male,49398,Salaried,Fair,61826,12,Single,Urban,3,1,Yes,Undergraduate,0
+22,Male,18478,Salaried,Fair,194962,60,Married,Urban,4,0,Yes,Undergraduate,1
+61,Female,77432,Salaried,Good,394572,24,Divorced,Semi-Urban,2,2,Yes,Undergraduate,0
+53,Male,32567,Salaried,Fair,176044,36,Single,Semi-Urban,0,2,Yes,Graduate,0
+55,Female,63675,Unemployed,Poor,239103,36,Married,Urban,0,1,No,High School,1
+49,Female,38492,Self-Employed,Good,387164,60,Married,Semi-Urban,1,0,Yes,Undergraduate,0
+52,Female,61750,Salaried,Good,55495,48,Single,Urban,2,2,No,High School,0
+29,Male,71137,Unemployed,Fair,78481,48,Married,Urban,3,3,No,Graduate,0
+60,Male,57962,Salaried,Good,192339,48,Single,Urban,3,3,Yes,Graduate,0
+47,Male,60117,Self-Employed,Fair,430041,24,Married,Semi-Urban,2,1,No,Undergraduate,1
+55,Female,43031,Unemployed,Good,286774,60,Married,Urban,3,1,Yes,Graduate,1
+24,Female,36320,Salaried,Fair,187815,60,Married,Rural,1,1,No,Undergraduate,1
+33,Female,47765,Self-Employed,Fair,498016,48,Single,Semi-Urban,4,1,Yes,Graduate,1
+22,Male,38201,Salaried,Fair,153475,48,Married,Semi-Urban,0,2,Yes,Undergraduate,1
+26,Female,94344,Salaried,Poor,229845,12,Single,Rural,2,0,No,High School,0
+51,Female,25152,Salaried,Poor,369186,12,Married,Semi-Urban,0,1,Yes,Undergraduate,1
+51,Male,65041,Salaried,Fair,99476,36,Single,Rural,4,1,No,High School,0
+38,Female,55343,Self-Employed,Fair,273177,36,Single,Urban,2,2,Yes,Undergraduate,1
+44,Male,49597,Unemployed,Good,340696,60,Married,Urban,4,1,Yes,Undergraduate,0
+36,Male,74597,Self-Employed,Fair,246314,60,Single,Urban,3,1,Yes,High School,0
+58,Female,50967,Unemployed,Good,488988,24,Married,Urban,3,0,Yes,High School,1
+42,Male,32301,Self-Employed,Poor,486946,24,Married,Rural,3,3,Yes,Undergraduate,1
+35,Female,50834,Salaried,Good,210020,12,Married,Urban,4,1,No,Graduate,0
+23,Female,41336,Salaried,Fair,257383,36,Single,Semi-Urban,4,2,No,Undergraduate,1
+32,Female,55065,Salaried,Good,119093,12,Divorced,Semi-Urban,4,0,No,Graduate,0
+60,Male,61261,Self-Employed,Fair,119123,12,Single,Semi-Urban,0,2,No,Graduate,0
+59,Male,27818,Unemployed,Poor,66535,36,Married,Urban,4,0,Yes,Undergraduate,0
+55,Female,68906,Salaried,Good,378634,24,Single,Semi-Urban,3,0,No,High School,0
+59,Male,39902,Self-Employed,Poor,96562,36,Married,Urban,1,1,Yes,High School,1
+55,Male,53872,Self-Employed,Good,431186,48,Divorced,Urban,4,1,No,Graduate,1
+39,Male,57340,Self-Employed,Fair,306323,48,Married,Semi-Urban,1,1,Yes,Graduate,0
+51,Female,52347,Salaried,Poor,401224,48,Divorced,Semi-Urban,3,3,No,High School,1
+36,Male,42817,Salaried,Good,308916,60,Single,Urban,4,3,No,Graduate,1
+48,Female,35228,Salaried,Poor,239607,24,Single,Rural,0,2,No,Undergraduate,1
+55,Female,39620,Salaried,Good,280063,24,Single,Urban,0,1,No,Graduate,0
+59,Male,76303,Salaried,Good,91269,60,Married,Urban,1,3,No,Graduate,0
+54,Male,27682,Self-Employed,Poor,130674,12,Single,Urban,0,1,No,High School,1
+45,Female,30615,Salaried,Good,354606,48,Married,Semi-Urban,0,3,Yes,Graduate,1
+36,Female,29737,Unemployed,Poor,446343,48,Single,Semi-Urban,0,3,Yes,Graduate,1
+51,Female,47715,Salaried,Poor,335291,12,Single,Urban,3,0,Yes,Graduate,0
+63,Female,14505,Self-Employed,Good,488744,36,Single,Urban,0,1,Yes,High School,1
+38,Male,17928,Salaried,Fair,127095,36,Married,Semi-Urban,2,1,Yes,High School,1
+26,Male,39780,Self-Employed,Good,294172,24,Married,Urban,4,3,Yes,Graduate,0
+50,Male,19244,Unemployed,Good,250003,60,Married,Urban,0,1,Yes,Graduate,0
+25,Male,20874,Salaried,Good,140925,24,Single,Semi-Urban,0,3,No,Undergraduate,0
+31,Male,19394,Salaried,Good,116381,36,Married,Urban,0,1,No,Graduate,0
+38,Male,28067,Self-Employed,Good,149468,12,Married,Rural,2,0,Yes,Undergraduate,0
+31,Male,59624,Salaried,Good,292330,24,Single,Urban,0,1,Yes,Graduate,0
+38,Female,64114,Salaried,Poor,375893,48,Single,Semi-Urban,0,0,Yes,Graduate,1
+41,Female,83380,Salaried,Poor,481888,48,Married,Urban,4,2,Yes,Undergraduate,1
+45,Male,82647,Salaried,Fair,63731,12,Married,Rural,2,1,No,Graduate,0
+26,Female,60726,Self-Employed,Fair,436791,36,Single,Urban,2,1,Yes,High School,0
+55,Male,65553,Salaried,Poor,497728,48,Married,Semi-Urban,0,1,Yes,Graduate,0
+27,Female,47622,Unemployed,Good,101024,48,Single,Semi-Urban,2,0,No,Graduate,1
+23,Male,55397,Self-Employed,Fair,166712,60,Married,Urban,1,1,No,High School,0
+34,Female,83872,Self-Employed,Poor,151121,24,Single,Urban,2,1,Yes,Graduate,0
+64,Female,52424,Self-Employed,Good,315976,36,Married,Semi-Urban,2,3,No,Undergraduate,1
+64,Male,68064,Unemployed,Fair,82332,24,Married,Rural,2,2,Yes,Graduate,0
+32,Male,26312,Salaried,Poor,62467,36,Single,Urban,3,0,Yes,Undergraduate,1
+44,Male,31675,Unemployed,Poor,91025,48,Single,Urban,3,3,Yes,Undergraduate,1
+37,Male,51241,Self-Employed,Fair,194179,60,Married,Rural,3,0,Yes,Graduate,1
+52,Male,47998,Self-Employed,Good,127994,24,Single,Urban,2,3,Yes,High School,0
+32,Female,32601,Self-Employed,Good,144202,48,Married,Rural,1,2,Yes,Undergraduate,0
+37,Male,93147,Salaried,Good,93481,36,Divorced,Semi-Urban,2,3,No,Graduate,0
+29,Female,48451,Salaried,Fair,445797,24,Single,Semi-Urban,0,0,No,Undergraduate,0
+25,Female,36145,Self-Employed,Good,125118,24,Married,Urban,1,1,Yes,Undergraduate,0
+61,Male,48032,Salaried,Poor,436154,48,Single,Urban,3,1,Yes,Graduate,1
+25,Female,45508,Self-Employed,Good,494854,24,Married,Semi-Urban,4,2,No,Graduate,1
+46,Male,48756,Salaried,Good,173714,60,Married,Rural,1,0,Yes,Graduate,1
+24,Female,13125,Salaried,Fair,451634,60,Divorced,Rural,3,0,No,Graduate,1
+53,Male,70838,Salaried,Fair,274699,48,Single,Urban,1,0,No,Undergraduate,0
+24,Female,71976,Salaried,Good,210185,36,Married,Urban,1,2,Yes,Undergraduate,0
+48,Female,74406,Salaried,Good,134363,48,Married,Urban,2,1,Yes,High School,0
+50,Male,51508,Salaried,Fair,435751,60,Married,Rural,0,3,Yes,Graduate,0
+53,Male,58249,Unemployed,Good,375188,12,Divorced,Urban,4,2,Yes,Graduate,0
+40,Female,27675,Self-Employed,Good,261027,12,Married,Urban,3,3,Yes,Undergraduate,0
+42,Female,61657,Salaried,Poor,323958,24,Married,Urban,1,1,No,Undergraduate,1
+26,Male,50035,Self-Employed,Fair,411484,24,Married,Urban,4,2,Yes,Undergraduate,1
+39,Male,35791,Unemployed,Good,322168,12,Married,Rural,1,1,Yes,Graduate,1
+49,Female,62294,Self-Employed,Poor,244360,60,Married,Semi-Urban,0,3,Yes,Graduate,0
+63,Male,63068,Salaried,Poor,421380,24,Married,Urban,4,0,Yes,Graduate,1
+43,Female,46212,Unemployed,Fair,107836,48,Married,Urban,3,0,Yes,High School,0
+42,Male,53767,Self-Employed,Fair,319579,48,Married,Urban,1,3,Yes,Graduate,0
+27,Male,24365,Salaried,Poor,305095,60,Divorced,Urban,0,0,Yes,High School,1
+22,Female,69863,Salaried,Poor,382745,24,Married,Urban,4,3,No,Undergraduate,1
+26,Male,27023,Self-Employed,Fair,311176,48,Single,Semi-Urban,1,2,Yes,Graduate,1
+62,Male,30891,Salaried,Good,433015,24,Single,Urban,1,2,No,Undergraduate,0
+33,Male,46246,Self-Employed,Fair,299717,24,Single,Urban,3,2,Yes,High School,1
+47,Male,67290,Salaried,Fair,184479,48,Single,Urban,0,0,Yes,High School,0
+55,Female,67278,Unemployed,Good,411087,12,Married,Semi-Urban,2,1,Yes,Graduate,0
+35,Male,44903,Self-Employed,Good,82940,48,Married,Semi-Urban,1,0,No,Graduate,0
+47,Female,60460,Salaried,Poor,55666,60,Married,Semi-Urban,4,0,Yes,Graduate,0
+48,Female,11218,Salaried,Fair,349266,36,Married,Semi-Urban,3,1,Yes,Graduate,1
+30,Female,30613,Self-Employed,Good,430791,48,Single,Semi-Urban,3,1,Yes,Undergraduate,0
+47,Male,31020,Self-Employed,Fair,206164,24,Single,Urban,1,1,Yes,High School,0
+43,Male,70044,Self-Employed,Good,441897,24,Single,Rural,1,1,Yes,Graduate,0
+51,Female,58093,Salaried,Good,435546,48,Married,Urban,1,0,No,Undergraduate,0
+64,Female,48693,Salaried,Fair,256717,36,Divorced,Urban,2,3,Yes,Undergraduate,0
+38,Female,50634,Salaried,Good,413334,48,Married,Semi-Urban,1,2,No,Graduate,0
+47,Male,76366,Self-Employed,Good,412612,36,Married,Urban,0,3,Yes,Graduate,0
+57,Male,41596,Salaried,Poor,441351,36,Married,Rural,4,0,No,Undergraduate,1
+22,Female,18718,Salaried,Good,76505,60,Single,Urban,1,1,No,High School,1
+29,Female,66743,Self-Employed,Good,86713,24,Married,Rural,2,2,Yes,Undergraduate,0
+56,Female,48636,Unemployed,Poor,497603,24,Divorced,Rural,4,2,No,Graduate,1
+36,Female,64073,Salaried,Fair,355313,36,Divorced,Rural,3,3,No,Graduate,1
+43,Female,44104,Salaried,Fair,254354,24,Single,Rural,1,0,Yes,Graduate,1
+35,Male,28226,Self-Employed,Poor,127511,12,Married,Rural,4,0,Yes,Undergraduate,1
+47,Male,53056,Self-Employed,Good,494958,36,Single,Semi-Urban,3,0,No,Undergraduate,0
+49,Male,45203,Salaried,Fair,352666,24,Single,Urban,2,2,Yes,Graduate,1
+44,Male,48698,Unemployed,Fair,262204,12,Married,Urban,0,3,Yes,High School,1
+35,Female,77331,Self-Employed,Poor,300694,60,Married,Semi-Urban,1,2,No,Undergraduate,1
+45,Male,23025,Salaried,Fair,299836,24,Married,Rural,0,2,Yes,Undergraduate,0
+23,Male,50718,Salaried,Fair,284561,12,Married,Semi-Urban,2,1,No,High School,0
+47,Male,28620,Salaried,Fair,411541,48,Married,Rural,4,3,No,Graduate,1
+35,Male,10000,Self-Employed,Fair,53880,48,Divorced,Rural,4,1,No,High School,0
+28,Male,44020,Salaried,Fair,486670,12,Married,Urban,2,0,Yes,Graduate,0
+24,Male,45620,Self-Employed,Fair,498927,36,Married,Urban,2,2,Yes,Graduate,0
+44,Female,57470,Self-Employed,Fair,93539,36,Divorced,Urban,1,3,Yes,High School,0
+64,Male,40649,Salaried,Fair,290056,24,Married,Urban,3,0,Yes,High School,0
+39,Female,15219,Self-Employed,Fair,269057,48,Single,Semi-Urban,0,3,Yes,Undergraduate,1
+59,Male,28551,Unemployed,Fair,64799,36,Married,Rural,0,2,Yes,Undergraduate,0
+56,Male,71339,Salaried,Poor,154843,36,Single,Semi-Urban,4,3,Yes,Undergraduate,0
+36,Male,28267,Salaried,Fair,493942,48,Married,Urban,4,0,Yes,High School,0
+46,Female,76664,Salaried,Poor,98784,60,Single,Urban,1,1,No,Graduate,1
+58,Female,65999,Unemployed,Poor,163034,36,Married,Urban,2,2,No,High School,1
+49,Male,38644,Unemployed,Fair,486549,12,Single,Semi-Urban,0,1,No,Undergraduate,1
+31,Male,30418,Salaried,Fair,484044,24,Married,Urban,1,2,No,Undergraduate,1
+60,Female,65958,Self-Employed,Poor,250598,36,Single,Urban,4,0,Yes,Graduate,1
+38,Male,40181,Salaried,Fair,104362,36,Married,Urban,4,2,No,Undergraduate,0
+60,Male,14086,Salaried,Poor,103997,60,Married,Urban,0,1,No,High School,1
+43,Female,56246,Salaried,Fair,231413,12,Single,Rural,4,2,Yes,Undergraduate,1
+47,Female,53345,Salaried,Fair,462289,24,Married,Urban,4,0,Yes,High School,1
+46,Male,67754,Salaried,Good,414543,36,Single,Urban,3,2,Yes,Graduate,0
+38,Female,51991,Self-Employed,Good,326693,24,Divorced,Urban,2,1,Yes,Undergraduate,0
+34,Female,34017,Salaried,Poor,369064,48,Single,Urban,4,0,Yes,High School,1
+41,Male,70393,Unemployed,Fair,266398,36,Married,Semi-Urban,3,1,Yes,Undergraduate,1
+46,Female,72339,Salaried,Fair,310464,36,Single,Semi-Urban,1,2,No,Undergraduate,0
+25,Female,49664,Salaried,Poor,463532,48,Single,Urban,4,3,Yes,Undergraduate,1
+31,Male,46206,Salaried,Fair,207255,60,Single,Semi-Urban,1,1,Yes,High School,0
+24,Male,18534,Self-Employed,Fair,406004,36,Married,Urban,4,2,No,High School,1
+62,Male,32849,Salaried,Fair,74624,24,Married,Semi-Urban,0,3,Yes,Graduate,0
+39,Female,60215,Salaried,Fair,243587,12,Married,Urban,3,3,No,High School,1
+57,Male,33854,Unemployed,Good,284784,24,Married,Urban,3,0,Yes,Graduate,0
+43,Female,15863,Salaried,Fair,96705,60,Married,Semi-Urban,0,3,No,Graduate,1
+55,Female,114917,Salaried,Fair,139326,12,Married,Rural,2,1,Yes,High School,0
+29,Male,15731,Self-Employed,Good,469972,24,Single,Semi-Urban,3,1,Yes,Graduate,1
+61,Female,90135,Salaried,Fair,372534,24,Divorced,Urban,1,3,Yes,High School,1
+40,Male,38851,Salaried,Good,118369,48,Single,Urban,3,2,No,Graduate,0
+63,Female,43308,Salaried,Good,251893,60,Married,Rural,2,1,No,Graduate,0
+62,Female,31554,Salaried,Good,321733,48,Married,Urban,1,1,Yes,Undergraduate,0
+58,Male,60656,Salaried,Good,163012,12,Divorced,Urban,1,0,No,Graduate,0
+27,Male,16204,Salaried,Fair,457332,48,Divorced,Urban,0,2,Yes,Undergraduate,0
+47,Male,10000,Salaried,Poor,385325,60,Divorced,Urban,4,3,No,Graduate,1
+55,Male,77203,Salaried,Fair,225858,36,Single,Urban,0,2,No,Graduate,0
+27,Male,28920,Self-Employed,Good,275758,36,Married,Urban,4,0,Yes,Graduate,0
+58,Male,59921,Salaried,Good,173711,12,Single,Urban,0,0,Yes,Graduate,0
+54,Female,23290,Salaried,Good,126425,36,Married,Rural,4,2,No,Undergraduate,1
+43,Male,59168,Unemployed,Fair,473502,48,Married,Urban,3,0,No,Graduate,1
+42,Male,78670,Self-Employed,Good,65994,12,Single,Urban,1,0,No,Undergraduate,0
+27,Female,34457,Salaried,Fair,161915,60,Married,Semi-Urban,4,0,No,High School,1
+27,Male,10000,Unemployed,Good,435105,12,Married,Semi-Urban,3,2,Yes,Undergraduate,1
+25,Female,78775,Salaried,Poor,154672,12,Married,Urban,2,0,No,High School,1
+51,Female,63524,Salaried,Good,338783,24,Married,Rural,0,3,Yes,Graduate,0
+32,Female,35528,Self-Employed,Good,329349,24,Single,Urban,2,3,No,Graduate,1
+51,Male,40640,Salaried,Poor,368821,12,Married,Rural,3,1,Yes,High School,1
+52,Male,22786,Salaried,Good,82930,36,Married,Urban,2,3,Yes,Undergraduate,0
+45,Male,73405,Salaried,Good,123313,24,Married,Urban,2,1,Yes,Undergraduate,0
+30,Female,34305,Salaried,Fair,274923,60,Married,Rural,3,2,Yes,Undergraduate,1
+24,Male,16625,Salaried,Fair,163153,48,Married,Semi-Urban,1,0,Yes,Graduate,1
+52,Male,49272,Unemployed,Fair,330460,24,Single,Urban,4,3,No,Graduate,1
+61,Female,27799,Salaried,Good,470520,12,Married,Urban,0,1,No,Undergraduate,0
+58,Male,24399,Unemployed,Good,282911,36,Single,Urban,4,2,Yes,Undergraduate,1
+57,Male,36398,Self-Employed,Good,146058,48,Divorced,Semi-Urban,0,1,No,Undergraduate,0
+45,Male,46727,Self-Employed,Good,137876,24,Single,Urban,4,0,No,High School,0
+52,Female,17377,Self-Employed,Poor,135366,36,Married,Urban,2,3,Yes,Graduate,1
+27,Male,72702,Self-Employed,Fair,63403,36,Married,Urban,1,2,Yes,Graduate,0
+23,Female,58543,Salaried,Good,392196,36,Single,Semi-Urban,2,1,No,High School,0
+41,Female,37692,Salaried,Fair,298550,12,Married,Rural,1,2,No,Undergraduate,0
+49,Male,26933,Salaried,Good,311420,60,Single,Semi-Urban,3,1,Yes,Undergraduate,0
+32,Female,43215,Unemployed,Poor,385639,36,Single,Urban,0,1,No,Graduate,1
+25,Male,62988,Self-Employed,Good,213004,48,Divorced,Rural,0,0,Yes,Graduate,0
+36,Male,59891,Salaried,Good,408234,24,Divorced,Semi-Urban,3,0,Yes,Undergraduate,0
+27,Female,66170,Salaried,Fair,348845,48,Single,Rural,4,1,Yes,Graduate,0
+51,Female,35392,Salaried,Fair,446601,12,Married,Urban,3,3,Yes,High School,0
+59,Female,10000,Self-Employed,Fair,302396,12,Divorced,Urban,3,2,No,High School,1
+23,Male,69956,Salaried,Good,107241,48,Married,Semi-Urban,1,2,No,High School,0
+36,Male,41656,Self-Employed,Good,191439,60,Married,Urban,3,0,Yes,Graduate,0
+32,Male,58323,Unemployed,Fair,115030,12,Single,Semi-Urban,0,3,Yes,Undergraduate,1
+29,Male,78384,Salaried,Good,227577,12,Single,Rural,2,1,No,Graduate,0
+47,Male,93688,Salaried,Poor,214404,48,Single,Rural,1,0,No,Graduate,1
+26,Male,32003,Salaried,Good,257397,12,Single,Rural,1,1,No,Graduate,0
+27,Male,47679,Salaried,Fair,478484,60,Married,Semi-Urban,4,1,No,Graduate,1
+47,Male,72336,Salaried,Fair,468779,60,Divorced,Urban,2,0,Yes,High School,0
+25,Male,28114,Salaried,Good,155185,60,Single,Urban,1,3,No,Graduate,1
+40,Male,33357,Unemployed,Fair,86404,24,Single,Urban,3,2,Yes,Graduate,0
+41,Female,33239,Salaried,Poor,105182,60,Married,Semi-Urban,1,0,Yes,High School,1
+54,Male,44438,Salaried,Good,345135,60,Married,Urban,1,3,Yes,Graduate,0
+41,Female,40597,Unemployed,Poor,154601,24,Single,Urban,1,1,Yes,Undergraduate,0
+33,Female,33124,Self-Employed,Fair,228735,36,Married,Semi-Urban,4,0,No,Graduate,1
+22,Male,25684,Salaried,Good,378030,12,Married,Semi-Urban,1,2,No,Graduate,0
+47,Female,61238,Self-Employed,Good,172002,60,Single,Rural,1,2,Yes,High School,0
+35,Female,71756,Salaried,Good,395992,12,Married,Semi-Urban,4,1,Yes,Graduate,0
+59,Female,74654,Self-Employed,Fair,467343,48,Married,Semi-Urban,2,0,Yes,Undergraduate,0
+58,Male,35378,Self-Employed,Fair,369836,12,Married,Semi-Urban,0,2,Yes,Graduate,0
+32,Male,62074,Self-Employed,Poor,275461,24,Married,Rural,4,0,No,Graduate,1
+57,Male,49726,Salaried,Poor,349644,12,Single,Semi-Urban,4,2,No,Graduate,1
+34,Male,33586,Self-Employed,Fair,345929,12,Married,Rural,1,1,No,Graduate,1
+64,Female,59684,Salaried,Fair,134146,12,Married,Rural,1,1,No,Graduate,0
+24,Female,32667,Salaried,Good,97997,36,Single,Rural,0,0,No,Undergraduate,0
+54,Male,37476,Salaried,Fair,57170,36,Divorced,Urban,1,3,Yes,Undergraduate,0
+27,Female,17465,Salaried,Good,194375,48,Single,Urban,3,3,Yes,Graduate,0
+31,Male,35715,Salaried,Fair,383887,24,Married,Urban,1,1,Yes,Graduate,0
+26,Male,50077,Self-Employed,Good,85187,12,Married,Urban,1,2,Yes,High School,0
+44,Female,76378,Unemployed,Good,246106,12,Single,Urban,3,3,No,High School,0
+31,Male,37930,Salaried,Good,182965,12,Married,Urban,0,1,Yes,Undergraduate,0
+23,Male,24236,Salaried,Good,194825,12,Single,Urban,3,2,Yes,High School,1
+34,Male,74947,Salaried,Fair,88090,36,Married,Semi-Urban,4,2,Yes,Graduate,0
+61,Male,34908,Salaried,Fair,371556,48,Married,Semi-Urban,3,3,No,Graduate,1
+23,Female,10032,Salaried,Fair,303478,60,Single,Urban,2,1,Yes,Undergraduate,1
+41,Female,47661,Unemployed,Fair,368174,24,Single,Semi-Urban,4,2,No,Undergraduate,1
+22,Female,38504,Salaried,Fair,67509,12,Single,Semi-Urban,1,2,No,Undergraduate,0
+58,Female,91007,Salaried,Good,118653,48,Married,Semi-Urban,4,0,Yes,Graduate,0
+30,Male,54507,Salaried,Good,218001,60,Married,Rural,0,0,Yes,High School,0
+38,Male,42073,Unemployed,Fair,441770,48,Single,Urban,0,3,No,High School,1
+30,Female,26510,Self-Employed,Fair,491507,36,Single,Urban,3,0,Yes,Graduate,0
+32,Male,51603,Unemployed,Good,316186,60,Married,Urban,4,1,No,Undergraduate,1
+36,Female,74134,Self-Employed,Good,243646,48,Married,Urban,1,3,Yes,Graduate,0
+45,Female,51236,Salaried,Good,349345,36,Married,Semi-Urban,0,3,Yes,Graduate,0
+59,Male,28051,Salaried,Fair,273354,48,Divorced,Urban,1,0,No,Graduate,0
+56,Female,55776,Self-Employed,Good,64016,48,Single,Urban,2,2,No,Graduate,1
+51,Female,44027,Salaried,Fair,337166,60,Divorced,Urban,0,1,No,Graduate,1
+52,Female,53972,Self-Employed,Poor,282034,36,Married,Urban,3,1,No,High School,1
+26,Male,37903,Salaried,Good,77938,12,Divorced,Semi-Urban,2,1,No,Graduate,0
+35,Male,37434,Salaried,Poor,224750,24,Married,Semi-Urban,4,3,No,Undergraduate,0
+32,Male,36644,Salaried,Fair,430315,60,Married,Urban,1,1,No,Graduate,0
+30,Male,63844,Self-Employed,Fair,310710,36,Single,Urban,0,2,Yes,Graduate,0
+55,Male,37635,Self-Employed,Fair,282320,48,Married,Urban,2,2,Yes,High School,0
+33,Female,35805,Salaried,Fair,373864,36,Married,Urban,2,0,No,Undergraduate,1
+56,Male,26158,Salaried,Fair,417658,24,Married,Rural,0,1,Yes,High School,1
+56,Female,54080,Salaried,Good,237877,24,Married,Urban,4,3,Yes,High School,1
+22,Female,51234,Salaried,Good,183058,12,Single,Semi-Urban,4,0,Yes,Graduate,0
+61,Female,36024,Salaried,Good,126478,12,Single,Rural,3,2,Yes,Graduate,0
+43,Male,30812,Salaried,Good,455377,24,Single,Urban,4,1,Yes,High School,0
+50,Female,82523,Salaried,Good,463905,60,Single,Urban,3,2,Yes,High School,0
+29,Male,10000,Salaried,Good,177101,60,Single,Rural,2,0,No,Undergraduate,1
+32,Male,54863,Salaried,Good,406843,48,Married,Rural,0,2,Yes,Undergraduate,1
+62,Female,70828,Salaried,Fair,241996,12,Married,Urban,4,1,Yes,Undergraduate,0
+58,Male,10000,Salaried,Poor,411417,48,Divorced,Semi-Urban,3,1,Yes,Graduate,1
+35,Male,60882,Salaried,Poor,255380,12,Married,Rural,2,0,Yes,Undergraduate,0
+51,Female,40594,Salaried,Fair,282200,24,Single,Urban,4,1,Yes,High School,0
+56,Male,50121,Self-Employed,Fair,113745,60,Married,Rural,1,2,No,Undergraduate,1
+42,Male,38535,Salaried,Poor,182283,60,Single,Urban,2,2,Yes,Graduate,0
+58,Male,66507,Salaried,Good,443445,24,Single,Semi-Urban,4,3,No,Graduate,0
+26,Female,52262,Salaried,Good,431116,48,Married,Rural,2,3,Yes,Graduate,0
+40,Female,47634,Self-Employed,Poor,491758,48,Married,Rural,0,3,Yes,Graduate,1
+35,Male,27022,Unemployed,Fair,457561,36,Single,Urban,0,2,Yes,High School,1
+47,Male,82645,Self-Employed,Fair,151489,12,Married,Urban,0,2,Yes,Graduate,0
+25,Male,45198,Self-Employed,Good,81819,48,Married,Semi-Urban,1,0,No,Graduate,0
+46,Male,90796,Salaried,Good,97779,24,Single,Semi-Urban,0,3,No,Graduate,0
+63,Female,83551,Self-Employed,Poor,263493,48,Married,Semi-Urban,1,2,No,Undergraduate,1
+46,Male,10000,Self-Employed,Fair,404388,60,Single,Rural,0,0,Yes,Undergraduate,1
+39,Male,31901,Salaried,Good,115584,12,Married,Rural,2,2,Yes,Graduate,0
+61,Female,24260,Salaried,Good,463166,36,Married,Urban,4,0,Yes,Graduate,1
+29,Female,44035,Salaried,Fair,196245,12,Single,Urban,4,3,No,Graduate,0
+60,Female,48743,Unemployed,Fair,298815,60,Married,Urban,0,3,Yes,Undergraduate,1
+61,Male,49598,Salaried,Good,370176,60,Married,Semi-Urban,4,3,No,Graduate,1
+35,Male,66082,Self-Employed,Poor,427218,60,Married,Semi-Urban,0,2,Yes,High School,1
+53,Male,74871,Salaried,Good,411417,60,Married,Semi-Urban,0,2,Yes,Undergraduate,0
+59,Male,64349,Salaried,Good,340180,24,Married,Urban,3,0,Yes,Graduate,0
+54,Female,33781,Salaried,Fair,304957,36,Married,Urban,3,1,Yes,Undergraduate,0
+44,Female,29359,Salaried,Good,121356,60,Married,Urban,3,1,No,Graduate,0
+36,Female,45055,Self-Employed,Poor,195364,60,Married,Semi-Urban,1,3,Yes,Undergraduate,1
+54,Female,53522,Self-Employed,Fair,53052,48,Single,Urban,3,1,No,Graduate,0
+46,Male,41336,Salaried,Fair,356521,36,Single,Urban,0,3,Yes,Undergraduate,0
+38,Female,18090,Self-Employed,Good,248910,12,Married,Urban,2,0,No,Undergraduate,1
+54,Male,58641,Salaried,Good,379963,36,Single,Semi-Urban,3,1,Yes,High School,0
+23,Male,37153,Unemployed,Good,425833,36,Single,Urban,3,1,No,Graduate,1
+35,Male,36549,Salaried,Fair,196692,36,Single,Rural,2,3,No,Graduate,0
+61,Male,43907,Salaried,Fair,80461,60,Single,Semi-Urban,0,0,No,Undergraduate,0
+61,Male,40202,Salaried,Poor,332894,60,Married,Semi-Urban,1,1,Yes,High School,1
+60,Female,37669,Salaried,Fair,59472,24,Single,Semi-Urban,3,1,No,High School,0
+27,Male,19397,Salaried,Poor,381407,12,Married,Urban,2,1,Yes,Graduate,1
+27,Male,42755,Self-Employed,Fair,162036,48,Married,Urban,0,0,Yes,Graduate,0
+24,Male,59059,Unemployed,Good,238674,36,Single,Rural,4,0,Yes,Undergraduate,0
+28,Female,50292,Self-Employed,Good,337667,12,Married,Semi-Urban,1,1,Yes,Graduate,0
+29,Female,63962,Salaried,Fair,211838,12,Married,Rural,2,3,No,Graduate,0
+63,Female,30429,Salaried,Good,415406,24,Single,Semi-Urban,2,3,Yes,Graduate,0
+36,Male,19438,Salaried,Good,116060,48,Single,Urban,2,1,Yes,Undergraduate,0
+50,Female,40083,Salaried,Fair,321223,36,Single,Urban,3,0,No,High School,1
+54,Male,32715,Self-Employed,Poor,189471,48,Single,Semi-Urban,4,1,Yes,High School,1
+51,Female,34793,Salaried,Good,372870,24,Married,Urban,1,0,No,Graduate,0
+60,Female,49234,Salaried,Fair,405050,60,Married,Urban,0,1,Yes,Undergraduate,0
+48,Male,34938,Salaried,Poor,328676,12,Single,Rural,0,0,Yes,High School,0
+57,Male,19998,Unemployed,Fair,434833,36,Married,Urban,4,2,Yes,Graduate,1
+50,Male,33820,Salaried,Good,93162,60,Single,Urban,2,3,No,Undergraduate,0
+59,Male,51801,Salaried,Good,446965,24,Married,Rural,2,2,No,Graduate,0
+54,Male,58429,Salaried,Fair,323497,48,Married,Rural,2,3,No,Graduate,1
+58,Female,58228,Salaried,Fair,162313,12,Married,Urban,2,0,Yes,Graduate,1
+48,Male,53489,Salaried,Poor,78477,36,Single,Rural,2,2,Yes,Graduate,1
+54,Male,41638,Salaried,Fair,205642,60,Married,Rural,4,3,Yes,Undergraduate,0
+25,Male,53098,Self-Employed,Good,136373,60,Married,Urban,3,1,Yes,Graduate,0
+43,Male,44153,Salaried,Good,454653,12,Married,Urban,1,0,Yes,Graduate,0
+23,Female,47261,Self-Employed,Fair,219176,48,Married,Urban,2,0,No,Graduate,0
+31,Male,26213,Unemployed,Good,244442,24,Married,Semi-Urban,3,1,Yes,High School,0
